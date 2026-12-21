@@ -1,0 +1,13 @@
+<Window x:Class="WarehouseApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Складской учёт"
+        Width="1024"
+        Height="600"
+        MinWidth="1024"
+        MinHeight="600"
+        WindowStartupLocation="CenterScreen">
+    <Grid>
+        <!-- Пустой шаблон главного окна (вариант №4 «Складской учёт») -->
+    </Grid>
+</Window>

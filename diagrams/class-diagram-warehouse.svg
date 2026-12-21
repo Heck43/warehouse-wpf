@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="976" viewBox="0 0 1440 976" font-family="Arial, sans-serif">
+  <defs>
+    <marker id="inhBlue" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#FFFFFF" stroke="#1E40AF" stroke-width="1.3"/>
+    </marker>
+    <marker id="inhGray" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#FFFFFF" stroke="#475569" stroke-width="1.3"/>
+    </marker>
+    <marker id="openGray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#475569" stroke-width="1.3"/>
+    </marker>
+    <marker id="openDark" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#334155" stroke-width="1.3"/>
+    </marker>
+    <marker id="diamondDark" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="14" markerHeight="10" orient="auto">
+      <path d="M 1 5 L 8 1 L 15 5 L 8 9 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+    </marker>
+  </defs>
+
+  <rect width="1440" height="976" fill="#FFFFFF"/>
+
+  <text x="48" y="40" font-size="18" font-weight="600" fill="#0F172A">Диаграмма классов — Складской учёт</text>
+  <text x="48" y="64" font-size="12" fill="#475569">Вариант 4 (Задания.pdf, стр. 8–9) — предварительная проектная модель (архитектура MVVM по лекциям), код не реализован</text>
+
+  <!-- Views -->
+  <rect x="48" y="96" width="1344" height="160" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="6,4"/>
+  <text x="64" y="116" font-size="12" font-weight="600" fill="#334155">Views (окна WPF по ТЗ)</text>
+
+  <g font-size="11" fill="#0F172A">
+    <rect x="72" y="132" width="280" height="104" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/>
+    <line x1="72" y1="156" x2="352" y2="156" stroke="#334155"/>
+    <line x1="72" y1="196" x2="352" y2="196" stroke="#334155"/>
+    <text x="212" y="149" text-anchor="middle" font-weight="600">LoginWindow</text>
+    <text x="80" y="172">- LoginBox : TextBox</text>
+    <text x="80" y="188">- PasswordBox : PasswordBox</text>
+    <text x="80" y="212">+ LoginButton_Click()</text>
+    <text x="80" y="228">+ ExitButton_Click()</text>
+
+    <rect x="384" y="132" width="320" height="104" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/>
+    <line x1="384" y1="156" x2="704" y2="156" stroke="#334155"/>
+    <line x1="384" y1="196" x2="704" y2="196" stroke="#334155"/>
+    <text x="544" y="149" text-anchor="middle" font-weight="600">MainWindow (Min 1024×600)</text>
+    <text x="392" y="172">- ProductsGrid : DataGrid</text>
+    <text x="392" y="188">- SuppliersGrid : DataGrid</text>
+    <text x="392" y="212">+ ProductsGrid_DoubleClick()</text>
+    <text x="392" y="228">+ SuppliersGrid_DoubleClick()</text>
+
+    <rect x="736" y="132" width="304" height="104" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/>
+    <line x1="736" y1="156" x2="1040" y2="156" stroke="#334155"/>
+    <line x1="736" y1="192" x2="1040" y2="192" stroke="#334155"/>
+    <text x="888" y="149" text-anchor="middle" font-weight="600">ProductDialogWindow (Min 400×350)</text>
+    <text x="744" y="178" fill="#475569">Поля товара и индикация ошибок</text>
+    <text x="744" y="210">+ SaveButton_Click()</text>
+    <text x="744" y="226">+ CancelButton_Click()</text>
+
+    <rect x="1072" y="132" width="296" height="104" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/>
+    <line x1="1072" y1="156" x2="1368" y2="156" stroke="#334155"/>
+    <line x1="1072" y1="192" x2="1368" y2="192" stroke="#334155"/>
+    <text x="1220" y="149" text-anchor="middle" font-weight="600">SupplierDialogWindow (Min 400×350)</text>
+    <text x="1080" y="178" fill="#475569">Поля поставщика и индикация ошибок</text>
+    <text x="1080" y="210">+ SaveButton_Click()</text>
+    <text x="1080" y="226">+ CancelButton_Click()</text>
+  </g>
+
+  <!-- ViewModels и Commands -->
+  <rect x="48" y="280" width="1344" height="368" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="6,4"/>
+  <text x="64" y="300" font-size="12" font-weight="600" fill="#334155">ViewModels и Commands (рекомендация лекций MVVM)</text>
+
+  <g font-size="11" fill="#0F172A">
+    <rect x="72" y="320" width="224" height="64" fill="#F1F5F9" stroke="#475569" stroke-width="1.2"/>
+    <line x1="72" y1="356" x2="296" y2="356" stroke="#475569"/>
+    <text x="184" y="336" text-anchor="middle" fill="#475569">«interface»</text>
+    <text x="184" y="350" text-anchor="middle" font-weight="600">INotifyPropertyChanged</text>
+    <text x="80" y="374">+ PropertyChanged : event</text>
+
+    <rect x="384" y="320" width="288" height="64" fill="#FFFFFF" stroke="#1E40AF" stroke-width="1.2"/>
+    <line x1="384" y1="344" x2="672" y2="344" stroke="#1E40AF"/>
+    <line x1="384" y1="364" x2="672" y2="364" stroke="#1E40AF"/>
+    <text x="528" y="337" text-anchor="middle" font-weight="600" font-style="italic" fill="#1E40AF">ViewModelBase</text>
+    <text x="392" y="358">+ PropertyChanged : event</text>
+    <text x="392" y="378"># OnPropertyChanged(name : string)</text>
+
+    <rect x="768" y="316" width="240" height="72" fill="#F1F5F9" stroke="#475569" stroke-width="1.2"/>
+    <line x1="768" y1="352" x2="1008" y2="352" stroke="#475569"/>
+    <text x="888" y="332" text-anchor="middle" fill="#475569">«interface»</text>
+    <text x="888" y="346" text-anchor="middle" font-weight="600">IDataErrorInfo</text>
+    <text x="776" y="368">+ Error : string</text>
+    <text x="776" y="382">+ this[columnName] : string</text>
+
+    <rect x="1104" y="316" width="264" height="72" fill="#F1F5F9" stroke="#475569" stroke-width="1.2"/>
+    <line x1="1104" y1="352" x2="1368" y2="352" stroke="#475569"/>
+    <text x="1236" y="332" text-anchor="middle" fill="#475569">«interface»</text>
+    <text x="1236" y="346" text-anchor="middle" font-weight="600">ICommand</text>
+    <text x="1112" y="368">+ CanExecute(p) : bool</text>
+    <text x="1112" y="382">+ Execute(p) : void</text>
+
+    <rect x="72" y="440" width="280" height="144" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/>
+    <line x1="72" y1="464" x2="352" y2="464" stroke="#334155"/>
+    <line x1="72" y1="536" x2="352" y2="536" stroke="#334155"/>
+    <text x="212" y="457" text-anchor="middle" font-weight="600">LoginViewModel</text>
+    <text x="80" y="480">+ Login : string</text>
+    <text x="80" y="496">+ ErrorMessage : string</text>
+    <text x="80" y="512">+ LoginCommand : ICommand</text>
+    <text x="80" y="528">+ ExitCommand : ICommand</text>
+    <text x="80" y="556">+ TryAuthenticate(pwd : string) : bool</text>
+    <text x="80" y="572">+ ClearError() : void</text>
+
+    <rect x="384" y="440" width="320" height="144" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/>
+    <line x1="384" y1="464" x2="704" y2="464" stroke="#334155"/>
+    <line x1="384" y1="536" x2="704" y2="536" stroke="#334155"/>
+    <text x="544" y="457" text-anchor="middle" font-weight="600">MainViewModel</text>
+    <text x="392" y="480">+ Products : ObservableCollection&lt;Product&gt;</text>
+    <text x="392" y="496">+ SelectedProduct : Product?</text>
+    <text x="392" y="512">+ Suppliers : ObservableCollection&lt;Supplier&gt;</text>
+    <text x="392" y="528">+ SelectedSupplier : Supplier?</text>
+    <text x="392" y="556">+ Add/Edit/Delete/RefreshProductCmd</text>
+    <text x="392" y="572">+ Add/Edit/Delete/RefreshSupplierCmd</text>
+
+    <rect x="736" y="440" width="160" height="176" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/>
+    <line x1="736" y1="464" x2="896" y2="464" stroke="#334155"/>
+    <line x1="736" y1="552" x2="896" y2="552" stroke="#334155"/>
+    <text x="816" y="457" text-anchor="middle" font-weight="600">ProductDialogVM</text>
+    <text x="744" y="480">+ EditingProduct : Product</text>
+    <text x="744" y="496">+ PriceText : string</text>
+    <text x="744" y="512">+ QuantityText : string</text>
+    <text x="744" y="528">+ Error : string</text>
+    <text x="744" y="544">+ HasErrors : bool</text>
+    <text x="744" y="572">+ this[columnName] : string</text>
+    <text x="744" y="588">+ SaveCommand</text>
+    <text x="744" y="604">+ CancelCommand</text>
+
+    <rect x="912" y="440" width="168" height="160" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/>
+    <line x1="912" y1="464" x2="1080" y2="464" stroke="#334155"/>
+    <line x1="912" y1="532" x2="1080" y2="532" stroke="#334155"/>
+    <text x="996" y="457" text-anchor="middle" font-weight="600">SupplierDialogVM</text>
+    <text x="920" y="480">+ EditingSupplier : Supplier</text>
+    <text x="920" y="496">+ Error : string</text>
+    <text x="920" y="512">+ HasErrors : bool</text>
+    <text x="920" y="552">+ this[columnName] : string</text>
+    <text x="920" y="568">+ SaveCommand</text>
+    <text x="920" y="584">+ CancelCommand</text>
+
+    <rect x="1104" y="440" width="264" height="128" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/>
+    <line x1="1104" y1="464" x2="1368" y2="464" stroke="#334155"/>
+    <line x1="1104" y1="504" x2="1368" y2="504" stroke="#334155"/>
+    <text x="1236" y="457" text-anchor="middle" font-weight="600">RelayCommand</text>
+    <text x="1112" y="480">- _execute : Action&lt;object?&gt;</text>
+    <text x="1112" y="496">- _canExecute : Func&lt;object?, bool&gt;?</text>
+    <text x="1112" y="524">+ CanExecute(p) : bool</text>
+    <text x="1112" y="540">+ Execute(p) : void</text>
+    <text x="1112" y="556">+ RaiseCanExecuteChanged()</text>
+  </g>
+
+  <!-- Models -->
+  <rect x="48" y="672" width="1344" height="208" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="6,4"/>
+  <text x="64" y="692" font-size="12" font-weight="600" fill="#334155">Models (независимые сущности варианта 4, без связи между собой)</text>
+
+  <g font-size="11" fill="#0F172A">
+    <rect x="280" y="712" width="320" height="148" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/>
+    <line x1="280" y1="736" x2="600" y2="736" stroke="#334155"/>
+    <line x1="280" y1="836" x2="600" y2="836" stroke="#334155"/>
+    <text x="440" y="729" text-anchor="middle" font-weight="600">Product (Товар)</text>
+    <text x="292" y="752">+ Id : int</text>
+    <text x="292" y="768">+ Name : string</text>
+    <text x="292" y="784">+ Article : string</text>
+    <text x="292" y="800">+ Category : string</text>
+    <text x="292" y="816">+ Price : decimal (0.01–999999.99)</text>
+    <text x="292" y="831">+ Quantity : int (0–100000)</text>
+    <text x="292" y="852" fill="#475569">+ Clone() : Product (проектное решение)</text>
+
+    <rect x="792" y="712" width="304" height="136" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/>
+    <line x1="792" y1="736" x2="1096" y2="736" stroke="#334155"/>
+    <line x1="792" y1="820" x2="1096" y2="820" stroke="#334155"/>
+    <text x="944" y="729" text-anchor="middle" font-weight="600">Supplier (Поставщик)</text>
+    <text x="804" y="752">+ Id : int</text>
+    <text x="804" y="768">+ Name : string</text>
+    <text x="804" y="784">+ Inn : string</text>
+    <text x="804" y="800">+ ContactPerson : string</text>
+    <text x="804" y="815">+ Phone : string</text>
+    <text x="804" y="838" fill="#475569">+ Clone() : Supplier (проектное решение)</text>
+  </g>
+
+  <!-- Связи -->
+  <line x1="384" y1="352" x2="296" y2="352" stroke="#475569" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#inhGray)"/>
+  <line x1="1236" y1="440" x2="1236" y2="388" stroke="#475569" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#inhGray)"/>
+  <line x1="816" y1="440" x2="864" y2="388" stroke="#475569" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#inhGray)"/>
+  <line x1="996" y1="440" x2="928" y2="388" stroke="#475569" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#inhGray)"/>
+
+  <line x1="212" y1="440" x2="432" y2="384" stroke="#1E40AF" stroke-width="1.2" marker-end="url(#inhBlue)"/>
+  <line x1="544" y1="440" x2="528" y2="384" stroke="#1E40AF" stroke-width="1.2" marker-end="url(#inhBlue)"/>
+  <line x1="776" y1="440" x2="600" y2="384" stroke="#1E40AF" stroke-width="1.2" marker-end="url(#inhBlue)"/>
+  <line x1="952" y1="440" x2="640" y2="384" stroke="#1E40AF" stroke-width="1.2" marker-end="url(#inhBlue)"/>
+
+  <!-- Зависимости Views -> ViewModels -->
+  <line x1="212" y1="236" x2="212" y2="440" stroke="#475569" stroke-width="1" stroke-dasharray="5,4" marker-end="url(#openGray)"/>
+  <rect x="172" y="264" width="80" height="16" fill="#F8FAFC"/>
+  <text x="212" y="276" text-anchor="middle" font-size="11" fill="#475569">DataContext</text>
+
+  <line x1="544" y1="236" x2="544" y2="440" stroke="#475569" stroke-width="1" stroke-dasharray="5,4" marker-end="url(#openGray)"/>
+  <rect x="504" y="264" width="80" height="16" fill="#F8FAFC"/>
+  <text x="544" y="276" text-anchor="middle" font-size="11" fill="#475569">DataContext</text>
+
+  <line x1="888" y1="236" x2="816" y2="440" stroke="#475569" stroke-width="1" stroke-dasharray="5,4" marker-end="url(#openGray)"/>
+  <line x1="1220" y1="236" x2="996" y2="440" stroke="#475569" stroke-width="1" stroke-dasharray="5,4" marker-end="url(#openGray)"/>
+
+  <!-- Агрегация и ассоциации -->
+  <line x1="480" y1="584" x2="440" y2="712" stroke="#334155" stroke-width="1.2" marker-start="url(#diamondDark)" marker-end="url(#openDark)"/>
+  <text x="416" y="704" font-size="11" fill="#334155">0..*</text>
+  <line x1="624" y1="584" x2="832" y2="712" stroke="#334155" stroke-width="1.2" marker-start="url(#diamondDark)" marker-end="url(#openDark)"/>
+  <text x="804" y="704" font-size="11" fill="#334155">0..*</text>
+  <line x1="776" y1="616" x2="560" y2="712" stroke="#334155" stroke-width="1.2" marker-end="url(#openDark)"/>
+  <text x="576" y="708" font-size="11" fill="#334155">1</text>
+  <line x1="996" y1="600" x2="956" y2="712" stroke="#334155" stroke-width="1.2" marker-end="url(#openDark)"/>
+  <text x="970" y="706" font-size="11" fill="#334155">1</text>
+
+  <!-- Легенда -->
+  <rect x="48" y="904" width="1344" height="48" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="64" y="932" font-size="11" fill="#475569">Обозначения:   ——▷ наследование   |   - -▷ реализация интерфейса   |   ◇——&gt; агрегация   |   - -&gt; зависимость   |   Курсив применён только для абстрактного класса ViewModelBase</text>
+</svg>

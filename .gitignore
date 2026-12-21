@@ -1,0 +1,14 @@
+# .NET / Visual Studio build artifacts
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Temporary Word / OS files
+~$*.docx
+~$*.pptx
+.DS_Store
+Thumbs.db
