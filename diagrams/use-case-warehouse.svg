@@ -1,168 +1,100 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="944" viewBox="0 0 1280 944" font-family="Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1048" viewBox="0 0 1120 1048" font-family="Arial, sans-serif">
+  <title>Диаграмма вариантов использования — Складской учёт</title>
   <defs>
-    <marker id="arrBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#1E40AF" stroke-width="1.4"/>
-    </marker>
-    <marker id="arrRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#B91C1C" stroke-width="1.4"/>
-    </marker>
+    <marker id="mk_open_1E40AF" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#1E40AF" stroke-width="1.2"/></marker>
   </defs>
-
-  <rect width="1280" height="944" fill="#FFFFFF"/>
-
-  <text x="48" y="40" font-size="18" font-weight="600" fill="#0F172A">Диаграмма вариантов использования — Складской учёт</text>
-  <text x="48" y="64" font-size="12" fill="#475569">Вариант 4 (Задания.pdf, стр. 8–9) — предварительная модель, код приложения не реализован</text>
-
-  <!-- Граница системы -->
-  <rect x="256" y="96" width="976" height="744" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
-  <text x="272" y="120" font-size="12" font-weight="600" fill="#0F172A">WPF-приложение «Складской учёт»</text>
-
-  <!-- Зоны модулей -->
-  <rect x="280" y="136" width="928" height="168" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="6,4"/>
-  <text x="296" y="156" font-size="12" font-weight="600" fill="#334155">Модуль авторизации</text>
-
-  <rect x="280" y="328" width="928" height="240" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="6,4"/>
-  <text x="296" y="348" font-size="12" font-weight="600" fill="#334155">Вкладка «Товары»</text>
-
-  <rect x="280" y="592" width="928" height="224" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="6,4"/>
-  <text x="296" y="612" font-size="12" font-weight="600" fill="#334155">Вкладка «Поставщики»</text>
-
-  <!-- Актор -->
-  <g stroke="#0F172A" stroke-width="1.8" fill="none">
-    <circle cx="120" cy="440" r="16" fill="#FFFFFF"/>
-    <line x1="120" y1="456" x2="120" y2="496"/>
-    <line x1="92" y1="472" x2="148" y2="472"/>
-    <line x1="120" y1="496" x2="96" y2="528"/>
-    <line x1="120" y1="496" x2="144" y2="528"/>
-  </g>
-  <text x="120" y="552" text-anchor="middle" font-size="12" font-weight="600" fill="#0F172A">Администратор</text>
-  <text x="120" y="568" text-anchor="middle" font-size="11" fill="#475569">(admin / admin)</text>
-
-  <!-- Ассоциации актора -->
-  <g stroke="#475569" stroke-width="1">
-    <line x1="152" y1="464" x2="320" y2="202"/>
-    <line x1="152" y1="468" x2="320" y2="262"/>
-    <line x1="152" y1="472" x2="320" y2="380"/>
-    <line x1="152" y1="474" x2="320" y2="424"/>
-    <line x1="152" y1="476" x2="320" y2="468"/>
-    <line x1="152" y1="478" x2="320" y2="512"/>
-    <line x1="152" y1="480" x2="320" y2="548"/>
-    <line x1="152" y1="484" x2="320" y2="640"/>
-    <line x1="152" y1="486" x2="320" y2="684"/>
-    <line x1="152" y1="488" x2="320" y2="728"/>
-    <line x1="152" y1="490" x2="320" y2="772"/>
-    <line x1="152" y1="492" x2="320" y2="804"/>
-  </g>
-
-  <!-- Связи include / extend -->
-  <line x1="544" y1="202" x2="688" y2="202" stroke="#1E40AF" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrBlue)"/>
-  <rect x="580" y="192" width="68" height="16" fill="#F8FAFC"/>
-  <text x="614" y="204" text-anchor="middle" font-size="11" fill="#1E40AF">«include»</text>
-
-  <path d="M 1072 180 L 1072 160 L 432 160 L 432 180" fill="none" stroke="#1E40AF" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrBlue)"/>
-  <rect x="688" y="150" width="136" height="16" fill="#F8FAFC"/>
-  <text x="756" y="162" text-anchor="middle" font-size="11" fill="#1E40AF">«extend» при успехе</text>
-
-  <line x1="688" y1="262" x2="532" y2="216" stroke="#B91C1C" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrRed)"/>
-  <rect x="556" y="236" width="136" height="16" fill="#F8FAFC"/>
-  <text x="624" y="248" text-anchor="middle" font-size="11" fill="#B91C1C">«extend» при ошибке</text>
-
-  <line x1="560" y1="424" x2="720" y2="436" stroke="#1E40AF" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrBlue)"/>
-  <rect x="608" y="418" width="64" height="16" fill="#F8FAFC"/>
-  <text x="640" y="430" text-anchor="middle" font-size="11" fill="#1E40AF">«include»</text>
-
-  <line x1="560" y1="468" x2="720" y2="448" stroke="#1E40AF" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrBlue)"/>
-  <rect x="608" y="452" width="64" height="16" fill="#F8FAFC"/>
-  <text x="640" y="464" text-anchor="middle" font-size="11" fill="#1E40AF">«include»</text>
-
-  <line x1="560" y1="512" x2="720" y2="520" stroke="#1E40AF" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrBlue)"/>
-  <rect x="608" y="508" width="64" height="16" fill="#F8FAFC"/>
-  <text x="640" y="520" text-anchor="middle" font-size="11" fill="#1E40AF">«include»</text>
-
-  <line x1="560" y1="684" x2="720" y2="692" stroke="#1E40AF" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrBlue)"/>
-  <rect x="608" y="676" width="64" height="16" fill="#F8FAFC"/>
-  <text x="640" y="688" text-anchor="middle" font-size="11" fill="#1E40AF">«include»</text>
-
-  <line x1="560" y1="728" x2="720" y2="704" stroke="#1E40AF" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrBlue)"/>
-  <rect x="608" y="712" width="64" height="16" fill="#F8FAFC"/>
-  <text x="640" y="724" text-anchor="middle" font-size="11" fill="#1E40AF">«include»</text>
-
-  <line x1="560" y1="772" x2="720" y2="772" stroke="#1E40AF" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrBlue)"/>
-  <rect x="608" y="762" width="64" height="16" fill="#F8FAFC"/>
-  <text x="640" y="774" text-anchor="middle" font-size="11" fill="#1E40AF">«include»</text>
-
-  <!-- Овалы: Авторизация -->
-  <g font-size="11" fill="#0F172A">
-    <ellipse cx="432" cy="202" rx="112" ry="22" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/>
-    <text x="432" y="206" text-anchor="middle">UC-01. Войти в систему</text>
-
-    <ellipse cx="432" cy="262" rx="112" ry="22" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/>
-    <text x="432" y="266" text-anchor="middle">UC-02. Выйти из окна входа</text>
-
-    <ellipse cx="808" cy="202" rx="120" ry="22" fill="#FFFFFF" stroke="#1E40AF" stroke-width="1.2"/>
-    <text x="808" y="198" text-anchor="middle">UC-03. Проверить логин и пароль</text>
-    <text x="808" y="212" text-anchor="middle" fill="#475569">(admin / admin)</text>
-
-    <ellipse cx="1072" cy="202" rx="112" ry="22" fill="#FFFFFF" stroke="#1E40AF" stroke-width="1.2"/>
-    <text x="1072" y="198" text-anchor="middle">Открыть главное окно</text>
-    <text x="1072" y="212" text-anchor="middle">и закрыть окно входа</text>
-
-    <ellipse cx="808" cy="262" rx="120" ry="22" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.2"/>
-    <text x="808" y="258" text-anchor="middle" fill="#7F1D1D">UC-04. Вывести ошибку</text>
-    <text x="808" y="272" text-anchor="middle" fill="#7F1D1D">и очистить поля ввода</text>
-
-    <!-- Товары -->
-    <ellipse cx="440" cy="380" rx="120" ry="18" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/>
-    <text x="440" y="384" text-anchor="middle">UC-05. Просмотреть товары</text>
-
-    <ellipse cx="440" cy="424" rx="120" ry="18" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/>
-    <text x="440" y="428" text-anchor="middle">UC-06. Добавить товар</text>
-
-    <ellipse cx="440" cy="468" rx="120" ry="18" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/>
-    <text x="440" y="472" text-anchor="middle">UC-07. Редактировать товар</text>
-
-    <ellipse cx="440" cy="512" rx="120" ry="18" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/>
-    <text x="440" y="516" text-anchor="middle">UC-08. Удалить товар</text>
-
-    <ellipse cx="440" cy="548" rx="120" ry="14" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/>
-    <text x="440" y="552" text-anchor="middle">UC-09. Обновить список товаров</text>
-
-    <ellipse cx="892" cy="442" rx="172" ry="34" fill="#FFFFFF" stroke="#1E40AF" stroke-width="1.2"/>
-    <text x="892" y="432" text-anchor="middle">UC-10. Провалидировать поля товара</text>
-    <text x="892" y="447" text-anchor="middle" fill="#475569">Цена 0.01–999999.99; Кол-во 0–100000</text>
-    <text x="892" y="462" text-anchor="middle" fill="#475569">красная рамка и блок «Сохранить»</text>
-
-    <ellipse cx="904" cy="522" rx="184" ry="30" fill="#FFFFFF" stroke="#1E40AF" stroke-width="1.2"/>
-    <text x="904" y="512" text-anchor="middle">UC-11. Подтвердить удаление товара</text>
-    <text x="904" y="527" text-anchor="middle" fill="#475569">«Удалить запись о товаре "[Наименование]"?»</text>
-    <text x="904" y="541" text-anchor="middle" fill="#475569">кнопки «Да» и «Нет»</text>
-
-    <!-- Поставщики -->
-    <ellipse cx="440" cy="640" rx="120" ry="18" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/>
-    <text x="440" y="644" text-anchor="middle">UC-12. Просмотреть поставщиков</text>
-
-    <ellipse cx="440" cy="684" rx="120" ry="18" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/>
-    <text x="440" y="688" text-anchor="middle">UC-13. Добавить поставщика</text>
-
-    <ellipse cx="440" cy="728" rx="120" ry="18" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/>
-    <text x="440" y="732" text-anchor="middle">UC-14. Редактировать поставщика</text>
-
-    <ellipse cx="440" cy="772" rx="120" ry="18" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/>
-    <text x="440" y="776" text-anchor="middle">UC-15. Удалить поставщика</text>
-
-    <ellipse cx="440" cy="804" rx="120" ry="12" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/>
-    <text x="440" y="808" text-anchor="middle">UC-16. Обновить список поставщиков</text>
-
-    <ellipse cx="892" cy="696" rx="172" ry="28" fill="#FFFFFF" stroke="#1E40AF" stroke-width="1.2"/>
-    <text x="892" y="692" text-anchor="middle">UC-17. Провалидировать поля поставщика</text>
-    <text x="892" y="707" text-anchor="middle" fill="#475569">правила не уточнены в ТЗ</text>
-
-    <ellipse cx="904" cy="772" rx="184" ry="28" fill="#FFFFFF" stroke="#1E40AF" stroke-width="1.2"/>
-    <text x="904" y="768" text-anchor="middle">UC-18. Подтвердить удаление поставщика</text>
-    <text x="904" y="783" text-anchor="middle" fill="#475569">текст не уточнён в ТЗ, кнопки «Да» и «Нет»</text>
-  </g>
-
-  <!-- Легенда -->
-  <rect x="256" y="864" width="976" height="48" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
-  <text x="272" y="892" font-size="11" fill="#475569">Обозначения:   ——— ассоциация   |   - - -&gt; «include» обязательный шаг   |   - - -&gt; «extend» условное ветвление   |   В варианте 4 нет связи между вкладками и вычисляемых полей</text>
+  <rect width="1120" height="1048" fill="#FFFFFF"/>
+  <text x="48" y="40" font-size="18" font-weight="700" fill="#0F172A">Диаграмма вариантов использования — Складской учёт</text>
+  <text x="48" y="64" font-size="12" fill="#475569">Предварительная проектная модель: код в src/ ещё не написан. Вариант 4 (Задания.pdf, стр. 8–9).</text>
+  <rect x="248" y="96" width="824" height="840" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+  <text x="264" y="120" font-size="12" font-weight="700" fill="#0F172A">WPF-приложение «Складской учёт»</text>
+  <rect x="272" y="136" width="776" height="192" fill="none" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="288" y="156" font-size="12" font-weight="700" fill="#475569">Модуль авторизации</text>
+  <rect x="272" y="352" width="776" height="268" fill="none" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="288" y="372" font-size="12" font-weight="700" fill="#475569">Вкладка «Товары»</text>
+  <rect x="272" y="644" width="776" height="268" fill="none" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="288" y="664" font-size="12" font-weight="700" fill="#475569">Вкладка «Поставщики»</text>
+  <ellipse cx="440" cy="204" rx="140" ry="20" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="440" y="208" font-size="11" fill="#0F172A" text-anchor="middle">UC-01. Войти в систему</text>
+  <ellipse cx="440" cy="280" rx="140" ry="20" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="440" y="284" font-size="11" fill="#0F172A" text-anchor="middle">UC-02. Выйти из окна входа *</text>
+  <ellipse cx="872" cy="176" rx="148" ry="20" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="872" y="180" font-size="11" fill="#0F172A" text-anchor="middle">UC-03. Проверить логин и пароль</text>
+  <ellipse cx="872" cy="232" rx="148" ry="24" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="872" y="229" font-size="11" fill="#0F172A" text-anchor="middle">UC-04. Открыть главное окно</text>
+  <text x="872" y="243" font-size="11" fill="#0F172A" text-anchor="middle">и закрыть окно входа</text>
+  <ellipse cx="872" cy="292" rx="148" ry="24" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="872" y="289" font-size="11" fill="#0F172A" text-anchor="middle">UC-05. Вывести ошибку</text>
+  <text x="872" y="303" font-size="11" fill="#0F172A" text-anchor="middle">и очистить поля ввода</text>
+  <ellipse cx="440" cy="396" rx="140" ry="20" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="440" y="400" font-size="11" fill="#0F172A" text-anchor="middle">UC-06. Просмотреть товары</text>
+  <ellipse cx="440" cy="444" rx="140" ry="20" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="440" y="448" font-size="11" fill="#0F172A" text-anchor="middle">UC-07. Добавить товар</text>
+  <ellipse cx="440" cy="492" rx="140" ry="20" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="440" y="496" font-size="11" fill="#0F172A" text-anchor="middle">UC-08. Редактировать товар</text>
+  <ellipse cx="440" cy="540" rx="140" ry="20" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="440" y="544" font-size="11" fill="#0F172A" text-anchor="middle">UC-09. Удалить товар</text>
+  <ellipse cx="440" cy="588" rx="140" ry="20" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="440" y="592" font-size="11" fill="#0F172A" text-anchor="middle">UC-10. Обновить список товаров *</text>
+  <ellipse cx="872" cy="468" rx="148" ry="22" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="872" y="472" font-size="11" fill="#0F172A" text-anchor="middle">UC-11. Проверить поля товара</text>
+  <ellipse cx="872" cy="540" rx="148" ry="22" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="872" y="544" font-size="11" fill="#0F172A" text-anchor="middle">UC-12. Подтвердить удаление товара</text>
+  <ellipse cx="440" cy="688" rx="140" ry="20" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="440" y="692" font-size="11" fill="#0F172A" text-anchor="middle">UC-13. Просмотреть поставщиков</text>
+  <ellipse cx="440" cy="736" rx="140" ry="20" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="440" y="740" font-size="11" fill="#0F172A" text-anchor="middle">UC-14. Добавить поставщика</text>
+  <ellipse cx="440" cy="784" rx="140" ry="20" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="440" y="788" font-size="11" fill="#0F172A" text-anchor="middle">UC-15. Редактировать поставщика</text>
+  <ellipse cx="440" cy="832" rx="140" ry="20" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="440" y="836" font-size="11" fill="#0F172A" text-anchor="middle">UC-16. Удалить поставщика</text>
+  <ellipse cx="440" cy="880" rx="140" ry="20" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="440" y="884" font-size="11" fill="#0F172A" text-anchor="middle">UC-17. Обновить список поставщиков *</text>
+  <ellipse cx="872" cy="760" rx="148" ry="22" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="872" y="764" font-size="11" fill="#0F172A" text-anchor="middle">UC-18. Проверить поля поставщика *</text>
+  <ellipse cx="872" cy="832" rx="148" ry="22" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="872" y="836" font-size="11" fill="#0F172A" text-anchor="middle">UC-19. Подтвердить удаление поставщика *</text>
+  <ellipse cx="104" cy="480" rx="16" ry="16" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <polyline points="104,496 104,536" fill="none" stroke="#0F172A" stroke-width="1.5"/>
+  <polyline points="80,512 128,512" fill="none" stroke="#0F172A" stroke-width="1.5"/>
+  <polyline points="104,536 84,568" fill="none" stroke="#0F172A" stroke-width="1.5"/>
+  <polyline points="104,536 124,568" fill="none" stroke="#0F172A" stroke-width="1.5"/>
+  <text x="104" y="592" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">Пользователь</text>
+  <text x="104" y="608" font-size="11" fill="#475569" text-anchor="middle">(admin / admin)</text>
+  <polyline points="136,512 200,512" fill="none" stroke="#475569" stroke-width="1"/>
+  <polyline points="200,204 200,880" fill="none" stroke="#475569" stroke-width="1"/>
+  <polyline points="200,204 300,204" fill="none" stroke="#475569" stroke-width="1"/>
+  <polyline points="200,280 300,280" fill="none" stroke="#475569" stroke-width="1"/>
+  <polyline points="200,396 300,396" fill="none" stroke="#475569" stroke-width="1"/>
+  <polyline points="200,444 300,444" fill="none" stroke="#475569" stroke-width="1"/>
+  <polyline points="200,492 300,492" fill="none" stroke="#475569" stroke-width="1"/>
+  <polyline points="200,540 300,540" fill="none" stroke="#475569" stroke-width="1"/>
+  <polyline points="200,588 300,588" fill="none" stroke="#475569" stroke-width="1"/>
+  <polyline points="200,688 300,688" fill="none" stroke="#475569" stroke-width="1"/>
+  <polyline points="200,736 300,736" fill="none" stroke="#475569" stroke-width="1"/>
+  <polyline points="200,784 300,784" fill="none" stroke="#475569" stroke-width="1"/>
+  <polyline points="200,832 300,832" fill="none" stroke="#475569" stroke-width="1"/>
+  <polyline points="200,880 300,880" fill="none" stroke="#475569" stroke-width="1"/>
+  <polyline points="567.5,195.7 738.6,184.6" fill="none" stroke="#1E40AF" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_1E40AF)"/>
+  <text x="653.05" y="180.15" font-size="11" fill="#1E40AF" text-anchor="middle">«include»</text>
+  <polyline points="734.6,223.1 567.5,212.3" fill="none" stroke="#1E40AF" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_1E40AF)"/>
+  <text x="651.05" y="209.7" font-size="11" fill="#1E40AF" text-anchor="middle">«extend»</text>
+  <polyline points="779.8,273.2 520.4,220.4" fill="none" stroke="#1E40AF" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_1E40AF)"/>
+  <text x="663.07" y="265.44" font-size="11" fill="#1E40AF" text-anchor="middle">«extend»</text>
+  <polyline points="570.5,451.2 733.4,460.3" fill="none" stroke="#1E40AF" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_1E40AF)"/>
+  <text x="651.95" y="445.75" font-size="11" fill="#1E40AF" text-anchor="middle">«include»</text>
+  <polyline points="570.5,484.8 733.4,475.7" fill="none" stroke="#1E40AF" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_1E40AF)"/>
+  <text x="651.95" y="496.25" font-size="11" fill="#1E40AF" text-anchor="middle">«include»</text>
+  <polyline points="580,540 724,540" fill="none" stroke="#1E40AF" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_1E40AF)"/>
+  <text x="652" y="532" font-size="11" fill="#1E40AF" text-anchor="middle">«include»</text>
+  <polyline points="570.5,743.2 733.4,752.3" fill="none" stroke="#1E40AF" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_1E40AF)"/>
+  <text x="651.95" y="737.75" font-size="11" fill="#1E40AF" text-anchor="middle">«include»</text>
+  <polyline points="570.5,776.8 733.4,767.7" fill="none" stroke="#1E40AF" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_1E40AF)"/>
+  <text x="651.95" y="788.25" font-size="11" fill="#1E40AF" text-anchor="middle">«include»</text>
+  <polyline points="580,832 724,832" fill="none" stroke="#1E40AF" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_1E40AF)"/>
+  <text x="652" y="824" font-size="11" fill="#1E40AF" text-anchor="middle">«include»</text>
+  <text x="48" y="972" font-size="12" fill="#475569">Обозначения: сплошная линия — ассоциация; пунктир со стрелкой — «include» (обязательный шаг) и «extend» (условное расширение).</text>
+  <text x="48" y="988" font-size="12" fill="#475569">Условия «extend»: UC-04 выполняется при верных логине и пароле (admin / admin), UC-05 — при неверных.</text>
+  <text x="48" y="1004" font-size="12" fill="#475569">* Проектные решения (не описаны в ТЗ, стр. 8–9): действие кнопок «Выход» (UC-02) и «Обновить» (UC-10, UC-17), правила проверки полей поставщика (UC-18) и текст</text>
+  <text x="48" y="1020" font-size="12" fill="#475569">подтверждения его удаления (UC-19).</text>
 </svg>
