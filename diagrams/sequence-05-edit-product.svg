@@ -1,78 +1,88 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1408" height="1208" viewBox="0 0 1408 1208" font-family="Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1336" viewBox="0 0 1560 1336" font-family="Arial, sans-serif">
   <title>Диаграмма последовательности 5. Редактирование товара</title>
   <defs>
     <marker id="mk_block_334155" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#334155" stroke="#334155" stroke-width="1"/></marker>
     <marker id="mk_open_334155" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#334155" stroke-width="1.2"/></marker>
   </defs>
-  <rect width="1408" height="1208" fill="#FFFFFF"/>
+  <rect width="1560" height="1336" fill="#FFFFFF"/>
   <text x="48" y="40" font-size="18" font-weight="700" fill="#0F172A">Диаграмма последовательности 5. Редактирование товара</text>
   <text x="48" y="64" font-size="12" fill="#475569">Предварительная проектная модель: код в src/ ещё не написан. Вариант 4 «Складской учёт» (Задания.pdf, стр. 8–9).</text>
   <rect x="96" y="96" width="128" height="40" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
   <text x="160" y="121" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">Пользователь</text>
-  <rect x="368" y="96" width="128" height="40" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
-  <text x="432" y="121" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">MainWindow</text>
-  <rect x="640" y="96" width="128" height="40" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
-  <text x="704" y="121" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">MainViewModel</text>
-  <rect x="896" y="96" width="160" height="40" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
-  <text x="976" y="121" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">ProductDialogWindow</text>
-  <rect x="1160" y="96" width="176" height="40" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
-  <text x="1248" y="121" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">ProductDialogViewModel</text>
-  <rect x="48" y="596" width="1312" height="520" fill="none" stroke="#1E40AF" stroke-width="1"/>
-  <polygon points="48,596 92,596 92,608 84,616 48,616" fill="#FFFFFF" stroke="#1E40AF" stroke-width="1"/>
-  <text x="56" y="610" font-size="11" font-weight="700" fill="#1E40AF">alt</text>
-  <polyline points="160,136 160,1128" fill="none" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 4"/>
-  <polyline points="432,136 432,1128" fill="none" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 4"/>
-  <polyline points="704,136 704,1128" fill="none" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 4"/>
-  <polyline points="976,136 976,1128" fill="none" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 4"/>
-  <polyline points="1248,136 1248,1128" fill="none" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 4"/>
-  <polyline points="160,196 432,196" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
-  <text x="296" y="174" font-size="12" fill="#0F172A" text-anchor="middle">Двойной клик по строке или</text>
-  <text x="296" y="190" font-size="12" fill="#0F172A" text-anchor="middle">«Редактировать» при выбранной строке</text>
-  <polyline points="432,236 704,236" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
-  <text x="568" y="230" font-size="12" fill="#0F172A" text-anchor="middle">EditProductCommand.Execute()</text>
-  <polyline points="704,276 976,276" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
-  <text x="840" y="270" font-size="12" fill="#0F172A" text-anchor="middle">Создать окно, ShowDialog()</text>
-  <polyline points="976,348 1248,348" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
-  <text x="1112" y="310" font-size="12" fill="#0F172A" text-anchor="middle">DataContext = new</text>
-  <text x="1112" y="326" font-size="12" fill="#0F172A" text-anchor="middle">ProductDialogViewModel( копия:</text>
-  <text x="1112" y="342" font-size="12" fill="#0F172A" text-anchor="middle">SelectedProduct.Clone() )</text>
-  <polyline points="1248,388 976,388" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_334155)"/>
-  <text x="1112" y="382" font-size="12" fill="#0F172A" text-anchor="middle">Поля заполнены текущими значениями</text>
-  <polyline points="160,428 976,428" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
-  <text x="168" y="422" font-size="12" fill="#0F172A">Изменить значения полей</text>
-  <polyline points="976,468 1248,468" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
-  <text x="1112" y="462" font-size="12" fill="#0F172A" text-anchor="middle">Привязка значений полей</text>
-  <polyline points="1248,496 1216,496 1216,520 1248,520" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
-  <text x="1204" y="504" font-size="12" fill="#0F172A" text-anchor="end">Проверить поля по тем же правилам,</text>
-  <text x="1204" y="520" font-size="12" fill="#0F172A" text-anchor="end">что при добавлении</text>
-  <polyline points="1248,580 976,580" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_334155)"/>
-  <text x="1112" y="558" font-size="12" fill="#0F172A" text-anchor="middle">Красная рамка и блокировка</text>
-  <text x="1112" y="574" font-size="12" fill="#0F172A" text-anchor="middle">«Сохранить» при ошибке</text>
-  <text x="168" y="612" font-size="12" fill="#1E40AF">[нажата «Сохранить», ошибок нет]</text>
-  <polyline points="160,648 976,648" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
-  <text x="168" y="642" font-size="12" fill="#0F172A">Нажать «Сохранить»</text>
-  <polyline points="976,688 1248,688" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
-  <text x="1112" y="682" font-size="12" fill="#0F172A" text-anchor="middle">SaveCommand.Execute()</text>
-  <polyline points="976,712 1008,712 1008,736 976,736" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
-  <text x="1020" y="728" font-size="12" fill="#0F172A">DialogResult = true, закрыть окно</text>
-  <polyline points="976,776 704,776" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_334155)"/>
-  <text x="840" y="770" font-size="12" fill="#0F172A" text-anchor="middle">true (результат ShowDialog)</text>
-  <polyline points="704,804 736,804 736,828 704,828" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
-  <text x="748" y="812" font-size="12" fill="#0F172A">Заменить SelectedProduct</text>
-  <text x="748" y="828" font-size="12" fill="#0F172A">значениями EditingProduct</text>
-  <polyline points="704,888 432,888" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_334155)"/>
-  <text x="568" y="866" font-size="12" fill="#0F172A" text-anchor="middle">Строка в таблице «Товары» обновлена</text>
-  <text x="568" y="882" font-size="12" fill="#0F172A" text-anchor="middle">(привязка)</text>
-  <polyline points="48,904 1360,904" fill="none" stroke="#1E40AF" stroke-width="1" stroke-dasharray="4 4"/>
-  <text x="168" y="920" font-size="12" fill="#1E40AF">[нажата «Отмена»]</text>
-  <polyline points="160,956 976,956" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
-  <text x="168" y="950" font-size="12" fill="#0F172A">Нажать «Отмена»</text>
-  <polyline points="976,980 1008,980 1008,1004 976,1004" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
-  <text x="1020" y="996" font-size="12" fill="#0F172A">DialogResult = false, закрыть окно</text>
-  <polyline points="976,1044 704,1044" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_334155)"/>
-  <text x="840" y="1038" font-size="12" fill="#0F172A" text-anchor="middle">false</text>
-  <polyline points="704,1072 736,1072 736,1096 704,1096" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
-  <text x="748" y="1080" font-size="12" fill="#0F172A">SelectedProduct не изменён: правка</text>
-  <text x="748" y="1096" font-size="12" fill="#0F172A">шла в копии</text>
-  <text x="48" y="1160" font-size="12" fill="#475569">Сплошная стрелка — вызов, пунктирная — ответ или привязка данных.</text>
+  <rect x="344" y="96" width="128" height="40" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="408" y="121" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">MainWindow</text>
+  <rect x="592" y="96" width="128" height="40" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="656" y="121" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">MainViewModel</text>
+  <rect x="824" y="96" width="160" height="40" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="904" y="121" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">ProductDialogWindow</text>
+  <rect x="1064" y="96" width="176" height="40" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="1152" y="121" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">ProductDialogViewModel</text>
+  <rect x="1336" y="96" width="128" height="40" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="1400" y="121" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">БД *</text>
+  <rect x="48" y="628" width="1464" height="600" fill="none" stroke="#1E40AF" stroke-width="1"/>
+  <polygon points="48,628 92,628 92,640 84,648 48,648" fill="#FFFFFF" stroke="#1E40AF" stroke-width="1"/>
+  <text x="56" y="642" font-size="11" font-weight="700" fill="#1E40AF">alt</text>
+  <polyline points="160,136 160,1240" fill="none" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 4"/>
+  <polyline points="408,136 408,1240" fill="none" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 4"/>
+  <polyline points="656,136 656,1240" fill="none" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 4"/>
+  <polyline points="904,136 904,1240" fill="none" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 4"/>
+  <polyline points="1152,136 1152,1240" fill="none" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 4"/>
+  <polyline points="1400,136 1400,1240" fill="none" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 4"/>
+  <polyline points="160,212 408,212" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
+  <text x="284" y="174" font-size="12" fill="#0F172A" text-anchor="middle">Двойной клик по строке или</text>
+  <text x="284" y="190" font-size="12" fill="#0F172A" text-anchor="middle">«Редактировать» при выбранной</text>
+  <text x="284" y="206" font-size="12" fill="#0F172A" text-anchor="middle">строке</text>
+  <polyline points="408,252 656,252" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
+  <text x="532" y="246" font-size="12" fill="#0F172A" text-anchor="middle">EditProductCommand.Execute()</text>
+  <polyline points="656,292 904,292" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
+  <text x="780" y="286" font-size="12" fill="#0F172A" text-anchor="middle">Создать окно, ShowDialog()</text>
+  <polyline points="904,364 1152,364" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
+  <text x="1028" y="326" font-size="12" fill="#0F172A" text-anchor="middle">DataContext = new</text>
+  <text x="1028" y="342" font-size="12" fill="#0F172A" text-anchor="middle">ProductDialogViewModel(копия:</text>
+  <text x="1028" y="358" font-size="12" fill="#0F172A" text-anchor="middle">SelectedProduct.Clone())</text>
+  <polyline points="1152,420 904,420" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_334155)"/>
+  <text x="1028" y="398" font-size="12" fill="#0F172A" text-anchor="middle">Поля заполнены текущими</text>
+  <text x="1028" y="414" font-size="12" fill="#0F172A" text-anchor="middle">значениями</text>
+  <polyline points="160,460 904,460" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
+  <text x="168" y="454" font-size="12" fill="#0F172A">Изменить значения полей</text>
+  <polyline points="904,500 1152,500" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
+  <text x="1028" y="494" font-size="12" fill="#0F172A" text-anchor="middle">Привязка значений полей</text>
+  <polyline points="1152,528 1184,528 1184,552 1152,552" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
+  <text x="1196" y="536" font-size="12" fill="#0F172A">Проверить поля по тем же</text>
+  <text x="1196" y="552" font-size="12" fill="#0F172A">правилам, что при добавлении</text>
+  <polyline points="1152,612 904,612" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_334155)"/>
+  <text x="1028" y="590" font-size="12" fill="#0F172A" text-anchor="middle">Красная рамка и блокировка</text>
+  <text x="1028" y="606" font-size="12" fill="#0F172A" text-anchor="middle">«Сохранить» при ошибке</text>
+  <text x="168" y="644" font-size="12" fill="#1E40AF">[нажата «Сохранить», ошибок нет]</text>
+  <polyline points="160,680 904,680" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
+  <text x="168" y="674" font-size="12" fill="#0F172A">Нажать «Сохранить»</text>
+  <polyline points="904,720 1152,720" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
+  <text x="1028" y="714" font-size="12" fill="#0F172A" text-anchor="middle">SaveCommand.Execute()</text>
+  <polyline points="904,744 936,744 936,768 904,768" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
+  <text x="948" y="760" font-size="12" fill="#0F172A">DialogResult = true, закрыть окно</text>
+  <polyline points="904,808 656,808" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_334155)"/>
+  <text x="780" y="802" font-size="12" fill="#0F172A" text-anchor="middle">true (результат ShowDialog)</text>
+  <polyline points="656,848 1400,848" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
+  <text x="664" y="842" font-size="12" fill="#0F172A">UPDATE в Products по Id *</text>
+  <polyline points="1400,888 656,888" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_334155)"/>
+  <text x="1392" y="882" font-size="12" fill="#0F172A" text-anchor="end">Запись обновлена</text>
+  <polyline points="656,916 688,916 688,940 656,940" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
+  <text x="700" y="924" font-size="12" fill="#0F172A">Обновить SelectedProduct</text>
+  <text x="700" y="940" font-size="12" fill="#0F172A">значениями EditingProduct</text>
+  <polyline points="656,1000 408,1000" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_334155)"/>
+  <text x="532" y="978" font-size="12" fill="#0F172A" text-anchor="middle">Строка в таблице «Товары»</text>
+  <text x="532" y="994" font-size="12" fill="#0F172A" text-anchor="middle">обновлена (привязка)</text>
+  <polyline points="48,1016 1512,1016" fill="none" stroke="#1E40AF" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="168" y="1032" font-size="12" fill="#1E40AF">[нажата «Отмена»]</text>
+  <polyline points="160,1068 904,1068" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
+  <text x="168" y="1062" font-size="12" fill="#0F172A">Нажать «Отмена»</text>
+  <polyline points="904,1092 936,1092 936,1116 904,1116" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
+  <text x="948" y="1108" font-size="12" fill="#0F172A">DialogResult = false, закрыть окно</text>
+  <polyline points="904,1156 656,1156" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_334155)"/>
+  <text x="780" y="1150" font-size="12" fill="#0F172A" text-anchor="middle">false</text>
+  <polyline points="656,1184 688,1184 688,1208 656,1208" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
+  <text x="700" y="1192" font-size="12" fill="#0F172A">SelectedProduct и БД не</text>
+  <text x="700" y="1208" font-size="12" fill="#0F172A">изменены: правка шла в копии</text>
+  <text x="48" y="1272" font-size="12" fill="#475569">Сплошная стрелка — вызов, пунктирная — ответ или привязка данных.</text>
+  <text x="48" y="1288" font-size="12" fill="#475569">* Проектное решение: работа с БД в ТЗ варианта 4 не описана (конкретная СУБД не задана).</text>
 </svg>

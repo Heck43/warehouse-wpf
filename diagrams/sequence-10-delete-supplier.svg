@@ -1,52 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1184" height="768" viewBox="0 0 1184 768" font-family="Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1408" height="848" viewBox="0 0 1408 848" font-family="Arial, sans-serif">
   <title>Диаграмма последовательности 10. Удаление поставщика с подтверждением</title>
   <defs>
     <marker id="mk_block_334155" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#334155" stroke="#334155" stroke-width="1"/></marker>
     <marker id="mk_open_334155" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#334155" stroke-width="1.2"/></marker>
   </defs>
-  <rect width="1184" height="768" fill="#FFFFFF"/>
+  <rect width="1408" height="848" fill="#FFFFFF"/>
   <text x="48" y="40" font-size="18" font-weight="700" fill="#0F172A">Диаграмма последовательности 10. Удаление поставщика с подтверждением</text>
   <text x="48" y="64" font-size="12" fill="#475569">Предварительная проектная модель: код в src/ ещё не написан. Вариант 4 «Складской учёт» (Задания.pdf, стр. 8–9).</text>
   <rect x="96" y="96" width="128" height="40" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
   <text x="160" y="121" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">Пользователь</text>
-  <rect x="384" y="96" width="128" height="40" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
-  <text x="448" y="121" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">MainWindow</text>
-  <rect x="672" y="96" width="128" height="40" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
-  <text x="736" y="121" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">MainViewModel</text>
-  <rect x="944" y="96" width="160" height="40" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
-  <text x="1024" y="121" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">Окно подтверждения</text>
-  <rect x="48" y="308" width="1088" height="352" fill="none" stroke="#1E40AF" stroke-width="1"/>
+  <rect x="368" y="96" width="128" height="40" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="432" y="121" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">MainWindow</text>
+  <rect x="640" y="96" width="128" height="40" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="704" y="121" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">MainViewModel</text>
+  <rect x="896" y="96" width="160" height="40" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="976" y="121" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">Окно подтверждения</text>
+  <rect x="1184" y="96" width="128" height="40" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="1248" y="121" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">БД *</text>
+  <rect x="48" y="308" width="1312" height="432" fill="none" stroke="#1E40AF" stroke-width="1"/>
   <polygon points="48,308 92,308 92,320 84,328 48,328" fill="#FFFFFF" stroke="#1E40AF" stroke-width="1"/>
   <text x="56" y="322" font-size="11" font-weight="700" fill="#1E40AF">alt</text>
-  <polyline points="160,136 160,672" fill="none" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 4"/>
-  <polyline points="448,136 448,672" fill="none" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 4"/>
-  <polyline points="736,136 736,672" fill="none" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 4"/>
-  <polyline points="1024,136 1024,672" fill="none" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 4"/>
-  <polyline points="160,180 448,180" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
-  <text x="304" y="174" font-size="12" fill="#0F172A" text-anchor="middle">Выделить строку, нажать «Удалить»</text>
-  <polyline points="448,220 736,220" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
-  <text x="592" y="214" font-size="12" fill="#0F172A" text-anchor="middle">DeleteSupplierCommand.Execute()</text>
-  <polyline points="736,292 1024,292" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
-  <text x="880" y="254" font-size="12" fill="#0F172A" text-anchor="middle">Подтверждение: «Удалить запись о</text>
-  <text x="880" y="270" font-size="12" fill="#0F172A" text-anchor="middle">поставщике &quot;[Название]&quot;?» *, кнопки «Да» и</text>
-  <text x="880" y="286" font-size="12" fill="#0F172A" text-anchor="middle">«Нет»</text>
+  <polyline points="160,136 160,752" fill="none" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 4"/>
+  <polyline points="432,136 432,752" fill="none" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 4"/>
+  <polyline points="704,136 704,752" fill="none" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 4"/>
+  <polyline points="976,136 976,752" fill="none" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 4"/>
+  <polyline points="1248,136 1248,752" fill="none" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 4"/>
+  <polyline points="160,180 432,180" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
+  <text x="296" y="174" font-size="12" fill="#0F172A" text-anchor="middle">Выделить строку, нажать «Удалить»</text>
+  <polyline points="432,220 704,220" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
+  <text x="568" y="214" font-size="12" fill="#0F172A" text-anchor="middle">DeleteSupplierCommand.Execute()</text>
+  <polyline points="704,292 976,292" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
+  <text x="840" y="254" font-size="12" fill="#0F172A" text-anchor="middle">Подтверждение: «Удалить запись о</text>
+  <text x="840" y="270" font-size="12" fill="#0F172A" text-anchor="middle">поставщике &quot;[Название]&quot;?» *, кнопки «Да»</text>
+  <text x="840" y="286" font-size="12" fill="#0F172A" text-anchor="middle">и «Нет»</text>
   <text x="168" y="324" font-size="12" fill="#1E40AF">[выбрана кнопка «Да»]</text>
-  <polyline points="160,360 1024,360" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
+  <polyline points="160,360 976,360" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
   <text x="168" y="354" font-size="12" fill="#0F172A">Нажать «Да»</text>
-  <polyline points="1024,400 736,400" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_334155)"/>
-  <text x="880" y="394" font-size="12" fill="#0F172A" text-anchor="middle">Yes</text>
-  <polyline points="736,424 768,424 768,448 736,448" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
-  <text x="780" y="440" font-size="12" fill="#0F172A">Suppliers.Remove(SelectedSupplier)</text>
-  <polyline points="736,488 448,488" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_334155)"/>
-  <text x="592" y="482" font-size="12" fill="#0F172A" text-anchor="middle">Строка исчезла из таблицы (привязка)</text>
-  <polyline points="48,504 1136,504" fill="none" stroke="#1E40AF" stroke-width="1" stroke-dasharray="4 4"/>
-  <text x="168" y="520" font-size="12" fill="#1E40AF">[выбрана кнопка «Нет»]</text>
-  <polyline points="160,556 1024,556" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
-  <text x="168" y="550" font-size="12" fill="#0F172A">Нажать «Нет»</text>
-  <polyline points="1024,596 736,596" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_334155)"/>
-  <text x="880" y="590" font-size="12" fill="#0F172A" text-anchor="middle">No</text>
-  <polyline points="736,620 768,620 768,644 736,644" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
-  <text x="780" y="636" font-size="12" fill="#0F172A">Suppliers не изменяется</text>
-  <text x="48" y="704" font-size="12" fill="#475569">Сплошная стрелка — вызов, пунктирная — ответ или привязка данных.</text>
-  <text x="48" y="720" font-size="12" fill="#475569">* Проектное решение: текст подтверждения для поставщиков в ТЗ не задан (стр. 9: CRUD «по аналогии с разделом „Товары“»).</text>
+  <polyline points="976,400 704,400" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_334155)"/>
+  <text x="840" y="394" font-size="12" fill="#0F172A" text-anchor="middle">Yes</text>
+  <polyline points="704,440 1248,440" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
+  <text x="712" y="434" font-size="12" fill="#0F172A">DELETE из Suppliers по Id *</text>
+  <polyline points="1248,480 704,480" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_334155)"/>
+  <text x="1240" y="474" font-size="12" fill="#0F172A" text-anchor="end">Запись удалена</text>
+  <polyline points="704,504 736,504 736,528 704,528" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
+  <text x="748" y="520" font-size="12" fill="#0F172A">Suppliers.Remove(SelectedSupplier)</text>
+  <polyline points="704,568 432,568" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_334155)"/>
+  <text x="568" y="562" font-size="12" fill="#0F172A" text-anchor="middle">Строка исчезла из таблицы (привязка)</text>
+  <polyline points="48,584 1360,584" fill="none" stroke="#1E40AF" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="168" y="600" font-size="12" fill="#1E40AF">[выбрана кнопка «Нет»]</text>
+  <polyline points="160,636 976,636" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
+  <text x="168" y="630" font-size="12" fill="#0F172A">Нажать «Нет»</text>
+  <polyline points="976,676 704,676" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_334155)"/>
+  <text x="840" y="670" font-size="12" fill="#0F172A" text-anchor="middle">No</text>
+  <polyline points="704,700 736,700 736,724 704,724" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
+  <text x="748" y="716" font-size="12" fill="#0F172A">Suppliers и БД не изменяются</text>
+  <text x="48" y="784" font-size="12" fill="#475569">Сплошная стрелка — вызов, пунктирная — ответ или привязка данных.</text>
+  <text x="48" y="800" font-size="12" fill="#475569">* Проектное решение: работа с БД и текст подтверждения для поставщиков в ТЗ не заданы (стр. 9: CRUD «по аналогии с разделом „Товары“»).</text>
 </svg>
