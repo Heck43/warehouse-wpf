@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="764" height="344" viewBox="0 0 764 344" font-family="Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="848" height="344" viewBox="0 0 848 344" font-family="Arial, sans-serif">
   <title>Диаграмма последовательности 2. Выход из окна авторизации</title>
   <defs>
     <marker id="mk_block_334155" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#334155" stroke="#334155" stroke-width="1"/></marker>
   </defs>
-  <rect width="764" height="344" fill="#FFFFFF"/>
+  <rect width="848" height="344" fill="#FFFFFF"/>
   <text x="48" y="40" font-size="18" font-weight="700" fill="#0F172A">Диаграмма последовательности 2. Выход из окна авторизации</text>
   <text x="48" y="64" font-size="12" fill="#475569">Предварительная проектная модель: код в src/ ещё не написан. Вариант 4 «Складской учёт» (Задания.pdf, стр. 8–9).</text>
   <rect x="96" y="96" width="128" height="40" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>

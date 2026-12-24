@@ -17,8 +17,8 @@
   <text x="904" y="121" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">SupplierDialogWindow</text>
   <rect x="1064" y="96" width="176" height="40" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
   <text x="1152" y="121" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">SupplierDialogViewModel</text>
-  <rect x="1336" y="96" width="128" height="40" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
-  <text x="1400" y="121" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">БД *</text>
+  <rect x="1312" y="96" width="176" height="40" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="1400" y="121" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">IWarehouseRepository *</text>
   <rect x="48" y="540" width="1464" height="592" fill="none" stroke="#1E40AF" stroke-width="1"/>
   <polygon points="48,540 92,540 92,552 84,560 48,560" fill="#FFFFFF" stroke="#1E40AF" stroke-width="1"/>
   <text x="56" y="554" font-size="11" font-weight="700" fill="#1E40AF">alt</text>
@@ -46,8 +46,8 @@
   <text x="1196" y="448" font-size="12" fill="#0F172A">Проверить поля поставщика</text>
   <text x="1196" y="464" font-size="12" fill="#0F172A">(правила в ТЗ не заданы)</text>
   <polyline points="1152,524 904,524" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_334155)"/>
-  <text x="1028" y="502" font-size="12" fill="#0F172A" text-anchor="middle">Красная рамка и блокировка</text>
-  <text x="1028" y="518" font-size="12" fill="#0F172A" text-anchor="middle">«Сохранить» при ошибке</text>
+  <text x="1028" y="502" font-size="12" fill="#0F172A" text-anchor="middle">Красная рамка, сообщение об ошибке</text>
+  <text x="1028" y="518" font-size="12" fill="#0F172A" text-anchor="middle">и блокировка «Сохранить»</text>
   <text x="168" y="556" font-size="12" fill="#1E40AF">[нажата «Сохранить», ошибок нет]</text>
   <polyline points="160,592 904,592" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
   <text x="168" y="586" font-size="12" fill="#0F172A">Нажать «Сохранить»</text>
@@ -58,9 +58,9 @@
   <polyline points="904,720 656,720" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_334155)"/>
   <text x="780" y="714" font-size="12" fill="#0F172A" text-anchor="middle">true (результат ShowDialog)</text>
   <polyline points="656,760 1400,760" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
-  <text x="664" y="754" font-size="12" fill="#0F172A">INSERT в Suppliers *</text>
+  <text x="664" y="754" font-size="12" fill="#0F172A">AddSupplier(EditingSupplier) *</text>
   <polyline points="1400,800 656,800" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_334155)"/>
-  <text x="1392" y="794" font-size="12" fill="#0F172A" text-anchor="end">Успешно, присвоен Id</text>
+  <text x="1392" y="794" font-size="12" fill="#0F172A" text-anchor="end">Присвоенный Id</text>
   <polyline points="656,828 688,828 688,852 656,852" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
   <text x="700" y="836" font-size="12" fill="#0F172A">Добавить EditingSupplier в</text>
   <text x="700" y="852" font-size="12" fill="#0F172A">Suppliers</text>
@@ -76,8 +76,8 @@
   <polyline points="904,1068 656,1068" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_334155)"/>
   <text x="780" y="1062" font-size="12" fill="#0F172A" text-anchor="middle">false</text>
   <polyline points="656,1092 688,1092 688,1116 656,1116" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
-  <text x="700" y="1108" font-size="12" fill="#0F172A">Suppliers и БД не изменяются</text>
+  <text x="700" y="1108" font-size="12" fill="#0F172A">Suppliers и хранилище не изменяются</text>
   <text x="48" y="1176" font-size="12" fill="#475569">Сплошная стрелка — вызов, пунктирная — ответ или привязка данных.</text>
-  <text x="48" y="1192" font-size="12" fill="#475569">* Проектное решение: работа с БД в ТЗ варианта 4 не описана (конкретная СУБД не задана).</text>
+  <text x="48" y="1192" font-size="12" fill="#475569">* Проектное решение: работа с БД через IWarehouseRepository (DatabaseRepository) в ТЗ варианта 4 не описана (СУБД не задана).</text>
   <text x="48" y="1208" font-size="12" fill="#475569">Правила проверки полей поставщика в ТЗ не заданы (стр. 9: «по аналогии с разделом „Товары“»).</text>
 </svg>

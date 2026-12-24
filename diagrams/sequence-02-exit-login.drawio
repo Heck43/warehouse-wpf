@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Antigravity" version="24.7.17" type="device">
   <diagram id="sequence-02-exit-login" name="Диаграмма последовательности 2. Выход из окна авторизации">
-    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="4" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="764" pageHeight="344" math="0" shadow="0">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="4" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="848" pageHeight="344" math="0" shadow="0">
       <root>
         <mxCell id="0"/>
         <mxCell id="1" parent="0"/>

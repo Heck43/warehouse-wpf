@@ -25,7 +25,7 @@
   <polyline points="160,180 448,180" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
   <text x="304" y="174" font-size="12" fill="#0F172A" text-anchor="middle">Ввести логин и пароль, нажать «Вход»</text>
   <polyline points="448,220 736,220" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
-  <text x="592" y="214" font-size="12" fill="#0F172A" text-anchor="middle">TryAuthenticate(login, password)</text>
+  <text x="592" y="214" font-size="12" fill="#0F172A" text-anchor="middle">TryAuthenticate(password)</text>
   <polyline points="736,248 768,248 768,272 736,272" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
   <text x="780" y="256" font-size="12" fill="#0F172A">Сравнить с учётной записью</text>
   <text x="780" y="272" font-size="12" fill="#0F172A">admin / admin</text>

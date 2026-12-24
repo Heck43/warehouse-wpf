@@ -1,21 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1488" height="1052" viewBox="0 0 1488 1052" font-family="Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1488" height="1112" viewBox="0 0 1488 1112" font-family="Arial, sans-serif">
   <title>Диаграмма классов — Складской учёт</title>
   <defs>
-    <marker id="mk_diamond_334155" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="16" markerHeight="10" orient="auto"><path d="M 1 5 L 8 1 L 15 5 L 8 9 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/></marker>
-    <marker id="mk_open_334155" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#334155" stroke-width="1.2"/></marker>
     <marker id="mk_open_475569" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#475569" stroke-width="1.2"/></marker>
-    <marker id="mk_tri_1E40AF" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto"><path d="M 1 1 L 11 6 L 1 11 z" fill="#FFFFFF" stroke="#1E40AF" stroke-width="1.2"/></marker>
+    <marker id="mk_open_334155" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#334155" stroke-width="1.2"/></marker>
     <marker id="mk_tri_475569" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto"><path d="M 1 1 L 11 6 L 1 11 z" fill="#FFFFFF" stroke="#475569" stroke-width="1.2"/></marker>
+    <marker id="mk_tri_1E40AF" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto"><path d="M 1 1 L 11 6 L 1 11 z" fill="#FFFFFF" stroke="#1E40AF" stroke-width="1.2"/></marker>
+    <marker id="mk_diamond_334155" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="16" markerHeight="10" orient="auto"><path d="M 1 5 L 8 1 L 15 5 L 8 9 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.2"/></marker>
   </defs>
-  <rect width="1488" height="1052" fill="#FFFFFF"/>
+  <rect width="1488" height="1112" fill="#FFFFFF"/>
   <text x="48" y="40" font-size="18" font-weight="700" fill="#0F172A">Диаграмма классов — Складской учёт</text>
   <text x="48" y="64" font-size="12" fill="#475569">Предварительная проектная модель: код в src/ ещё не написан. Вариант 4 (Задания.pdf, стр. 8–9), архитектура MVVM по лекциям.</text>
   <text x="48" y="104" font-size="12" font-weight="700" fill="#475569">Views</text>
   <text x="48" y="316" font-size="12" font-weight="700" fill="#475569">ViewModels</text>
+  <text x="96" y="556" font-size="12" font-weight="700" fill="#475569">Слой доступа к данным (проектное решение *)</text>
   <text x="848" y="556" font-size="12" font-weight="700" fill="#475569">Models</text>
-  <text x="48" y="820" font-size="12" font-weight="700" fill="#475569">Интерфейсы и базовые классы MVVM</text>
+  <text x="48" y="864" font-size="12" font-weight="700" fill="#475569">Интерфейсы и базовые классы MVVM</text>
   <rect x="48" y="112" width="296" height="104" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
-  <text x="196" y="128" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">LoginWindow</text>
+  <text x="196.0" y="128" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">LoginWindow</text>
   <polyline points="48,136 344,136" fill="none" stroke="#334155" stroke-width="1"/>
   <text x="56" y="152" font-size="11" fill="#0F172A">- LoginBox : TextBox</text>
   <text x="56" y="168" font-size="11" fill="#0F172A">- PasswordBox : PasswordBox</text>
@@ -23,8 +24,8 @@
   <text x="56" y="192" font-size="11" fill="#0F172A">+ LoginButton_Click()</text>
   <text x="56" y="208" font-size="11" fill="#0F172A">+ ExitButton_Click()</text>
   <rect x="412" y="112" width="296" height="120" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
-  <text x="560" y="128" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">MainWindow</text>
-  <text x="560" y="144" font-size="11" fill="#475569" text-anchor="middle">мин. размер 1024×600</text>
+  <text x="560.0" y="128" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">MainWindow</text>
+  <text x="560.0" y="144" font-size="11" fill="#475569" text-anchor="middle">мин. размер 1024×600</text>
   <polyline points="412,152 708,152" fill="none" stroke="#334155" stroke-width="1"/>
   <text x="420" y="168" font-size="11" fill="#0F172A">- ProductsGrid : DataGrid</text>
   <text x="420" y="184" font-size="11" fill="#0F172A">- SuppliersGrid : DataGrid</text>
@@ -32,43 +33,44 @@
   <text x="420" y="208" font-size="11" fill="#0F172A">+ ProductsGrid_DoubleClick()</text>
   <text x="420" y="224" font-size="11" fill="#0F172A">+ SuppliersGrid_DoubleClick()</text>
   <rect x="776" y="112" width="296" height="104" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
-  <text x="924" y="128" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">ProductDialogWindow</text>
-  <text x="924" y="144" font-size="11" fill="#475569" text-anchor="middle">мин. размер 400×350</text>
+  <text x="924.0" y="128" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">ProductDialogWindow</text>
+  <text x="924.0" y="144" font-size="11" fill="#475569" text-anchor="middle">мин. размер 400×350</text>
   <polyline points="776,152 1072,152" fill="none" stroke="#334155" stroke-width="1"/>
   <text x="784" y="168" font-size="11" fill="#0F172A">- NameBox, ArticleBox, CategoryBox : TextBox</text>
   <text x="784" y="184" font-size="11" fill="#0F172A">- PriceBox, QuantityBox : TextBox</text>
   <polyline points="776,192 1072,192" fill="none" stroke="#334155" stroke-width="1"/>
   <text x="784" y="208" font-size="11" fill="#0F172A">+ CancelButton_Click()</text>
   <rect x="1140" y="112" width="296" height="104" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
-  <text x="1288" y="128" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">SupplierDialogWindow</text>
-  <text x="1288" y="144" font-size="11" fill="#475569" text-anchor="middle">мин. размер 400×350</text>
+  <text x="1288.0" y="128" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">SupplierDialogWindow</text>
+  <text x="1288.0" y="144" font-size="11" fill="#475569" text-anchor="middle">мин. размер 400×350</text>
   <polyline points="1140,152 1436,152" fill="none" stroke="#334155" stroke-width="1"/>
   <text x="1148" y="168" font-size="11" fill="#0F172A">- NameBox, InnBox : TextBox</text>
   <text x="1148" y="184" font-size="11" fill="#0F172A">- ContactPersonBox, PhoneBox : TextBox</text>
   <polyline points="1140,192 1436,192" fill="none" stroke="#334155" stroke-width="1"/>
   <text x="1148" y="208" font-size="11" fill="#0F172A">+ CancelButton_Click()</text>
   <rect x="48" y="324" width="296" height="104" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
-  <text x="196" y="340" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">LoginViewModel</text>
+  <text x="196.0" y="340" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">LoginViewModel</text>
   <polyline points="48,348 344,348" fill="none" stroke="#334155" stroke-width="1"/>
   <text x="56" y="364" font-size="11" fill="#0F172A">+ Login : string</text>
   <text x="56" y="380" font-size="11" fill="#0F172A">+ ErrorMessage : string</text>
   <polyline points="48,388 344,388" fill="none" stroke="#334155" stroke-width="1"/>
   <text x="56" y="404" font-size="11" fill="#0F172A">+ TryAuthenticate(pwd : string) : bool</text>
   <text x="56" y="420" font-size="11" fill="#0F172A">+ ClearError() : void</text>
-  <rect x="412" y="324" width="296" height="168" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
-  <text x="560" y="340" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">MainViewModel</text>
+  <rect x="412" y="324" width="296" height="184" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="560.0" y="340" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">MainViewModel</text>
   <polyline points="412,348 708,348" fill="none" stroke="#334155" stroke-width="1"/>
-  <text x="420" y="364" font-size="11" fill="#0F172A">+ Products : ObservableCollection&lt;Product&gt;</text>
-  <text x="420" y="380" font-size="11" fill="#0F172A">+ SelectedProduct : Product?</text>
-  <text x="420" y="396" font-size="11" fill="#0F172A">+ Suppliers : ObservableCollection&lt;Supplier&gt;</text>
-  <text x="420" y="412" font-size="11" fill="#0F172A">+ SelectedSupplier : Supplier?</text>
-  <text x="420" y="428" font-size="11" fill="#0F172A">+ Add/Edit/Delete/RefreshProductCommand : ICommand</text>
-  <text x="420" y="444" font-size="11" fill="#0F172A">+ Add/Edit/Delete/RefreshSupplierCommand : ICommand</text>
-  <polyline points="412,452 708,452" fill="none" stroke="#334155" stroke-width="1"/>
-  <text x="420" y="468" font-size="11" fill="#0F172A">- OpenProductDialog(p : Product?) : bool</text>
-  <text x="420" y="484" font-size="11" fill="#0F172A">- OpenSupplierDialog(s : Supplier?) : bool</text>
+  <text x="420" y="364" font-size="11" fill="#0F172A">- _repository : IWarehouseRepository *</text>
+  <text x="420" y="380" font-size="11" fill="#0F172A">+ Products : ObservableCollection&lt;Product&gt;</text>
+  <text x="420" y="396" font-size="11" fill="#0F172A">+ SelectedProduct : Product?</text>
+  <text x="420" y="412" font-size="11" fill="#0F172A">+ Suppliers : ObservableCollection&lt;Supplier&gt;</text>
+  <text x="420" y="428" font-size="11" fill="#0F172A">+ SelectedSupplier : Supplier?</text>
+  <text x="420" y="444" font-size="11" fill="#0F172A">+ Add/Edit/Delete/RefreshProductCommand : ICommand</text>
+  <text x="420" y="460" font-size="11" fill="#0F172A">+ Add/Edit/Delete/RefreshSupplierCommand : ICommand</text>
+  <polyline points="412,468 708,468" fill="none" stroke="#334155" stroke-width="1"/>
+  <text x="420" y="484" font-size="11" fill="#0F172A">- OpenProductDialog(p : Product?) : bool</text>
+  <text x="420" y="500" font-size="11" fill="#0F172A">- OpenSupplierDialog(s : Supplier?) : bool</text>
   <rect x="776" y="324" width="296" height="152" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
-  <text x="924" y="340" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">ProductDialogViewModel</text>
+  <text x="924.0" y="340" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">ProductDialogViewModel</text>
   <polyline points="776,348 1072,348" fill="none" stroke="#334155" stroke-width="1"/>
   <text x="784" y="364" font-size="11" fill="#0F172A">+ EditingProduct : Product</text>
   <text x="784" y="380" font-size="11" fill="#0F172A">+ PriceText : string</text>
@@ -79,7 +81,7 @@
   <polyline points="776,452 1072,452" fill="none" stroke="#334155" stroke-width="1"/>
   <text x="784" y="468" font-size="11" fill="#0F172A">+ this[columnName] : string</text>
   <rect x="1140" y="324" width="296" height="120" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
-  <text x="1288" y="340" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">SupplierDialogViewModel</text>
+  <text x="1288.0" y="340" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">SupplierDialogViewModel</text>
   <polyline points="1140,348 1436,348" fill="none" stroke="#334155" stroke-width="1"/>
   <text x="1148" y="364" font-size="11" fill="#0F172A">+ EditingSupplier : Supplier</text>
   <text x="1148" y="380" font-size="11" fill="#0F172A">+ Error : string</text>
@@ -87,8 +89,33 @@
   <text x="1148" y="412" font-size="11" fill="#0F172A">+ SaveCommand : ICommand</text>
   <polyline points="1140,420 1436,420" fill="none" stroke="#334155" stroke-width="1"/>
   <text x="1148" y="436" font-size="11" fill="#0F172A">+ this[columnName] : string</text>
+  <rect x="96" y="564" width="264" height="176" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="228.0" y="580" font-size="11" fill="#475569" text-anchor="middle">«interface»</text>
+  <text x="228.0" y="596" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">IWarehouseRepository *</text>
+  <polyline points="96,604 360,604" fill="none" stroke="#334155" stroke-width="1"/>
+  <text x="104" y="620" font-size="11" fill="#0F172A">+ GetProducts() : List&lt;Product&gt;</text>
+  <text x="104" y="636" font-size="11" fill="#0F172A">+ AddProduct(p : Product) : int</text>
+  <text x="104" y="652" font-size="11" fill="#0F172A">+ UpdateProduct(p : Product) : void</text>
+  <text x="104" y="668" font-size="11" fill="#0F172A">+ DeleteProduct(id : int) : void</text>
+  <text x="104" y="684" font-size="11" fill="#0F172A">+ GetSuppliers() : List&lt;Supplier&gt;</text>
+  <text x="104" y="700" font-size="11" fill="#0F172A">+ AddSupplier(s : Supplier) : int</text>
+  <text x="104" y="716" font-size="11" fill="#0F172A">+ UpdateSupplier(s : Supplier) : void</text>
+  <text x="104" y="732" font-size="11" fill="#0F172A">+ DeleteSupplier(id : int) : void</text>
+  <rect x="444" y="564" width="264" height="184" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="576.0" y="580" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">DatabaseRepository *</text>
+  <polyline points="444,588 708,588" fill="none" stroke="#334155" stroke-width="1"/>
+  <text x="452" y="604" font-size="11" fill="#0F172A">- _connectionString : string</text>
+  <polyline points="444,612 708,612" fill="none" stroke="#334155" stroke-width="1"/>
+  <text x="452" y="628" font-size="11" fill="#0F172A">+ GetProducts() : List&lt;Product&gt;</text>
+  <text x="452" y="644" font-size="11" fill="#0F172A">+ AddProduct(p : Product) : int</text>
+  <text x="452" y="660" font-size="11" fill="#0F172A">+ UpdateProduct(p : Product) : void</text>
+  <text x="452" y="676" font-size="11" fill="#0F172A">+ DeleteProduct(id : int) : void</text>
+  <text x="452" y="692" font-size="11" fill="#0F172A">+ GetSuppliers() : List&lt;Supplier&gt;</text>
+  <text x="452" y="708" font-size="11" fill="#0F172A">+ AddSupplier(s : Supplier) : int</text>
+  <text x="452" y="724" font-size="11" fill="#0F172A">+ UpdateSupplier(s : Supplier) : void</text>
+  <text x="452" y="740" font-size="11" fill="#0F172A">+ DeleteSupplier(id : int) : void</text>
   <rect x="848" y="564" width="264" height="152" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
-  <text x="980" y="580" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">Product (Товар)</text>
+  <text x="980.0" y="580" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">Product (Товар)</text>
   <polyline points="848,588 1112,588" fill="none" stroke="#334155" stroke-width="1"/>
   <text x="856" y="604" font-size="11" fill="#0F172A">+ Id : int</text>
   <text x="856" y="620" font-size="11" fill="#0F172A">+ Name : string</text>
@@ -99,7 +126,7 @@
   <polyline points="848,692 1112,692" fill="none" stroke="#334155" stroke-width="1"/>
   <text x="856" y="708" font-size="11" fill="#0F172A">+ Clone() : Product (проектное решение)</text>
   <rect x="1172" y="564" width="264" height="136" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
-  <text x="1304" y="580" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">Supplier (Поставщик)</text>
+  <text x="1304.0" y="580" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">Supplier (Поставщик)</text>
   <polyline points="1172,588 1436,588" fill="none" stroke="#334155" stroke-width="1"/>
   <text x="1180" y="604" font-size="11" fill="#0F172A">+ Id : int</text>
   <text x="1180" y="620" font-size="11" fill="#0F172A">+ Name : string</text>
@@ -108,33 +135,33 @@
   <text x="1180" y="668" font-size="11" fill="#0F172A">+ Phone : string</text>
   <polyline points="1172,676 1436,676" fill="none" stroke="#334155" stroke-width="1"/>
   <text x="1180" y="692" font-size="11" fill="#0F172A">+ Clone() : Supplier (проектное решение)</text>
-  <rect x="48" y="828" width="296" height="64" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
-  <text x="196" y="844" font-size="11" fill="#475569" text-anchor="middle">«interface»</text>
-  <text x="196" y="860" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">INotifyPropertyChanged</text>
-  <polyline points="48,868 344,868" fill="none" stroke="#334155" stroke-width="1"/>
-  <text x="56" y="884" font-size="11" fill="#0F172A">+ PropertyChanged : event</text>
-  <rect x="412" y="828" width="296" height="88" fill="#FFFFFF" stroke="#1E40AF" stroke-width="1"/>
-  <text x="560" y="844" font-size="11" fill="#475569" text-anchor="middle">«abstract»</text>
-  <text x="560" y="860" font-size="12" font-weight="700" font-style="italic" fill="#0F172A" text-anchor="middle">ViewModelBase</text>
-  <polyline points="412,868 708,868" fill="none" stroke="#1E40AF" stroke-width="1"/>
-  <text x="420" y="884" font-size="11" fill="#0F172A">+ PropertyChanged : event</text>
-  <polyline points="412,892 708,892" fill="none" stroke="#1E40AF" stroke-width="1"/>
-  <text x="420" y="908" font-size="11" fill="#0F172A"># OnPropertyChanged(name : string)</text>
-  <rect x="776" y="828" width="296" height="80" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
-  <text x="924" y="844" font-size="11" fill="#475569" text-anchor="middle">«interface»</text>
-  <text x="924" y="860" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">ICommand</text>
-  <polyline points="776,868 1072,868" fill="none" stroke="#334155" stroke-width="1"/>
-  <text x="784" y="884" font-size="11" fill="#0F172A">+ CanExecute(p) : bool</text>
-  <text x="784" y="900" font-size="11" fill="#0F172A">+ Execute(p) : void</text>
-  <rect x="1140" y="828" width="296" height="120" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
-  <text x="1288" y="844" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">RelayCommand</text>
-  <polyline points="1140,852 1436,852" fill="none" stroke="#334155" stroke-width="1"/>
-  <text x="1148" y="868" font-size="11" fill="#0F172A">- _execute : Action&lt;object?&gt;</text>
-  <text x="1148" y="884" font-size="11" fill="#0F172A">- _canExecute : Func&lt;object?, bool&gt;?</text>
-  <polyline points="1140,892 1436,892" fill="none" stroke="#334155" stroke-width="1"/>
-  <text x="1148" y="908" font-size="11" fill="#0F172A">+ CanExecute(p) : bool</text>
-  <text x="1148" y="924" font-size="11" fill="#0F172A">+ Execute(p) : void</text>
-  <text x="1148" y="940" font-size="11" fill="#0F172A">+ RaiseCanExecuteChanged()</text>
+  <rect x="48" y="872" width="296" height="64" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="196.0" y="888" font-size="11" fill="#475569" text-anchor="middle">«interface»</text>
+  <text x="196.0" y="904" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">INotifyPropertyChanged</text>
+  <polyline points="48,912 344,912" fill="none" stroke="#334155" stroke-width="1"/>
+  <text x="56" y="928" font-size="11" fill="#0F172A">+ PropertyChanged : event</text>
+  <rect x="412" y="872" width="296" height="88" fill="#FFFFFF" stroke="#1E40AF" stroke-width="1"/>
+  <text x="560.0" y="888" font-size="11" fill="#475569" text-anchor="middle">«abstract»</text>
+  <text x="560.0" y="904" font-size="12" font-weight="700" font-style="italic" fill="#0F172A" text-anchor="middle">ViewModelBase</text>
+  <polyline points="412,912 708,912" fill="none" stroke="#1E40AF" stroke-width="1"/>
+  <text x="420" y="928" font-size="11" fill="#0F172A">+ PropertyChanged : event</text>
+  <polyline points="412,936 708,936" fill="none" stroke="#1E40AF" stroke-width="1"/>
+  <text x="420" y="952" font-size="11" fill="#0F172A"># OnPropertyChanged(name : string)</text>
+  <rect x="776" y="872" width="296" height="80" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="924.0" y="888" font-size="11" fill="#475569" text-anchor="middle">«interface»</text>
+  <text x="924.0" y="904" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">ICommand</text>
+  <polyline points="776,912 1072,912" fill="none" stroke="#334155" stroke-width="1"/>
+  <text x="784" y="928" font-size="11" fill="#0F172A">+ CanExecute(p) : bool</text>
+  <text x="784" y="944" font-size="11" fill="#0F172A">+ Execute(p) : void</text>
+  <rect x="1140" y="872" width="296" height="120" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="1288.0" y="888" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">RelayCommand</text>
+  <polyline points="1140,896 1436,896" fill="none" stroke="#334155" stroke-width="1"/>
+  <text x="1148" y="912" font-size="11" fill="#0F172A">- _execute : Action&lt;object?&gt;</text>
+  <text x="1148" y="928" font-size="11" fill="#0F172A">- _canExecute : Func&lt;object?, bool&gt;?</text>
+  <polyline points="1140,936 1436,936" fill="none" stroke="#334155" stroke-width="1"/>
+  <text x="1148" y="952" font-size="11" fill="#0F172A">+ CanExecute(p) : bool</text>
+  <text x="1148" y="968" font-size="11" fill="#0F172A">+ Execute(p) : void</text>
+  <text x="1148" y="984" font-size="11" fill="#0F172A">+ RaiseCanExecuteChanged()</text>
   <polyline points="196,216 196,324" fill="none" stroke="#475569" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_475569)"/>
   <text x="204" y="302" font-size="11" fill="#475569">DataContext</text>
   <polyline points="560,232 560,324" fill="none" stroke="#475569" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_475569)"/>
@@ -148,31 +175,35 @@
   <polyline points="672,324 672,260 812,260 812,216" fill="none" stroke="#475569" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_475569)"/>
   <polyline points="812,260 1176,260 1176,216" fill="none" stroke="#475569" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_475569)"/>
   <text x="742" y="252" font-size="11" fill="#475569" text-anchor="middle">ShowDialog()</text>
-  <polyline points="72,428 72,792 560,792 560,828" fill="none" stroke="#1E40AF" stroke-width="1" marker-end="url(#mk_tri_1E40AF)"/>
-  <polyline points="436,492 436,792 560,792 560,828" fill="none" stroke="#1E40AF" stroke-width="1" marker-end="url(#mk_tri_1E40AF)"/>
-  <polyline points="788,476 788,792 560,792 560,828" fill="none" stroke="#1E40AF" stroke-width="1" marker-end="url(#mk_tri_1E40AF)"/>
-  <polyline points="1152,444 1152,792 560,792 560,828" fill="none" stroke="#1E40AF" stroke-width="1" marker-end="url(#mk_tri_1E40AF)"/>
-  <polyline points="464,492 464,768 924,768 924,828" fill="none" stroke="#475569" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_475569)"/>
-  <polyline points="804,476 804,768 924,768 924,828" fill="none" stroke="#475569" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_475569)"/>
-  <polyline points="1164,444 1164,768 924,768 924,828" fill="none" stroke="#475569" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_475569)"/>
-  <text x="932" y="816" font-size="11" fill="#475569">«uses»</text>
-  <polyline points="412,860 344,860" fill="none" stroke="#475569" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_tri_475569)"/>
-  <polyline points="1140,860 1072,860" fill="none" stroke="#475569" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_tri_475569)"/>
+  <polyline points="420,508 420,536 228,536 228,564" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_open_334155)"/>
+  <text x="236" y="558" font-size="11" fill="#334155">1</text>
+  <polyline points="444,652 360,652" fill="none" stroke="#475569" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_tri_475569)"/>
+  <polyline points="72,428 72,836 560,836 560,872" fill="none" stroke="#1E40AF" stroke-width="1" marker-end="url(#mk_tri_1E40AF)"/>
+  <polyline points="428,508 428,540 392,540 392,836 560,836 560,872" fill="none" stroke="#1E40AF" stroke-width="1" marker-end="url(#mk_tri_1E40AF)"/>
+  <polyline points="788,476 788,836 560,836 560,872" fill="none" stroke="#1E40AF" stroke-width="1" marker-end="url(#mk_tri_1E40AF)"/>
+  <polyline points="1152,444 1152,836 560,836 560,872" fill="none" stroke="#1E40AF" stroke-width="1" marker-end="url(#mk_tri_1E40AF)"/>
+  <polyline points="692,508 692,520 748,520 748,812 924,812 924,872" fill="none" stroke="#475569" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_475569)"/>
+  <polyline points="804,476 804,812 924,812 924,872" fill="none" stroke="#475569" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_475569)"/>
+  <polyline points="1164,444 1164,812 924,812 924,872" fill="none" stroke="#475569" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_475569)"/>
+  <text x="932" y="860" font-size="11" fill="#475569">«uses»</text>
+  <polyline points="412,904 344,904" fill="none" stroke="#475569" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_tri_475569)"/>
+  <polyline points="1140,904 1072,904" fill="none" stroke="#475569" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_tri_475569)"/>
   <polyline points="1044,476 1044,484" fill="none" stroke="#334155" stroke-width="1"/>
   <ellipse cx="1044" cy="490" rx="6" ry="6" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
   <text x="1044" y="514" font-size="11" fill="#475569" text-anchor="middle">IDataErrorInfo</text>
   <polyline points="1408,444 1408,452" fill="none" stroke="#334155" stroke-width="1"/>
   <ellipse cx="1408" cy="458" rx="6" ry="6" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
   <text x="1408" y="482" font-size="11" fill="#475569" text-anchor="middle">IDataErrorInfo</text>
-  <polyline points="676,492 676,604 848,604" fill="none" stroke="#334155" stroke-width="1" marker-start="url(#mk_diamond_334155)" marker-end="url(#mk_open_334155)"/>
-  <text x="816" y="598" font-size="11" fill="#334155">0..*</text>
-  <polyline points="644,492 644,744 1268,744 1268,700" fill="none" stroke="#334155" stroke-width="1" marker-start="url(#mk_diamond_334155)" marker-end="url(#mk_open_334155)"/>
+  <polyline points="668,508 668,532 824,532 824,624 848,624" fill="none" stroke="#334155" stroke-width="1" marker-start="url(#mk_diamond_334155)" marker-end="url(#mk_open_334155)"/>
+  <text x="830" y="616" font-size="11" fill="#334155">0..*</text>
+  <polyline points="636,508 636,540 764,540 764,756 1268,756 1268,700" fill="none" stroke="#334155" stroke-width="1" marker-start="url(#mk_diamond_334155)" marker-end="url(#mk_open_334155)"/>
   <text x="1276" y="714" font-size="11" fill="#334155">0..*</text>
   <polyline points="976,476 976,564" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_open_334155)"/>
   <text x="984" y="556" font-size="11" fill="#334155">1</text>
   <polyline points="1304,444 1304,564" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_open_334155)"/>
   <text x="1312" y="556" font-size="11" fill="#334155">1</text>
-  <text x="48" y="988" font-size="12" fill="#475569">Обозначения: сплошная с белым треугольником — наследование; пунктир с белым треугольником — реализация интерфейса; пунктир с открытой стрелкой — зависимость (DataContext, открытие окна, использование ICommand); ромб —</text>
-  <text x="48" y="1004" font-size="12" fill="#475569">агрегация (коллекция в MainViewModel); сплошная с открытой стрелкой — ассоциация; кружок — реализуемый интерфейс IDataErrorInfo.</text>
-  <text x="48" y="1020" font-size="12" fill="#475569">Хранилище данных на диаграмме не показано: в ТЗ оно не задано. Clone() — проектное решение (правка копии, «Отмена» не меняет исходный объект). При разработке диаграмма будет актуализирована под итоговый код.</text>
+  <text x="48" y="1024" font-size="12" fill="#475569">Обозначения: сплошная с белым треугольником — наследование; пунктир с белым треугольником — реализация интерфейса; пунктир с открытой стрелкой — зависимость (DataContext,</text>
+  <text x="48" y="1040" font-size="12" fill="#475569">открытие окна, использование ICommand); ромб — агрегация (коллекция в MainViewModel); сплошная с открытой стрелкой — ассоциация; кружок — реализуемый интерфейс IDataErrorInfo.</text>
+  <text x="48" y="1056" font-size="12" fill="#475569">* Проектное решение: работа с БД и конкретная СУБД в ТЗ варианта 4 не заданы; IWarehouseRepository (DIP) и DatabaseRepository (SRP) отделяют запросы к БД от MainViewModel.</text>
+  <text x="48" y="1072" font-size="12" fill="#475569">Clone() — проектное решение (правка копии, «Отмена» не меняет исходный объект). При разработке диаграмма будет актуализирована под итоговый код.</text>
 </svg>

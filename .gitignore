@@ -12,3 +12,9 @@
 ~$*.pptx
 .DS_Store
 Thumbs.db
+
+# Local agent config, style guide and teacher materials
+.agents/
+AGENTS.md
+references/
+diagrams/STYLE_GUIDE.md

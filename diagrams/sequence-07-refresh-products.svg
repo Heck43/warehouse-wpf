@@ -13,8 +13,8 @@
   <text x="448" y="121" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">MainWindow</text>
   <rect x="672" y="96" width="128" height="40" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
   <text x="736" y="121" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">MainViewModel</text>
-  <rect x="960" y="96" width="128" height="40" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
-  <text x="1024" y="121" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">БД *</text>
+  <rect x="936" y="96" width="176" height="40" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="1024" y="121" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">IWarehouseRepository *</text>
   <polyline points="160,136 160,424" fill="none" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 4"/>
   <polyline points="448,136 448,424" fill="none" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 4"/>
   <polyline points="736,136 736,424" fill="none" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 4"/>
@@ -24,7 +24,7 @@
   <polyline points="448,220 736,220" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
   <text x="592" y="214" font-size="12" fill="#0F172A" text-anchor="middle">RefreshProductCommand.Execute()</text>
   <polyline points="736,260 1024,260" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
-  <text x="880" y="254" font-size="12" fill="#0F172A" text-anchor="middle">SELECT всех записей из Products *</text>
+  <text x="880" y="254" font-size="12" fill="#0F172A" text-anchor="middle">GetProducts() *</text>
   <polyline points="1024,300 736,300" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_334155)"/>
   <text x="880" y="294" font-size="12" fill="#0F172A" text-anchor="middle">Актуальный список товаров</text>
   <polyline points="736,324 768,324 768,348 736,348" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
@@ -33,5 +33,5 @@
   <text x="592" y="382" font-size="12" fill="#0F172A" text-anchor="middle">Таблица «Товары» перерисована</text>
   <text x="592" y="398" font-size="12" fill="#0F172A" text-anchor="middle">(привязка)</text>
   <text x="48" y="456" font-size="12" fill="#475569">Сплошная стрелка — вызов, пунктирная — ответ или привязка данных.</text>
-  <text x="48" y="472" font-size="12" fill="#475569">* Проектное решение: ТЗ называет кнопку «Обновить», но не описывает её действие; работа с БД в ТЗ не задана.</text>
+  <text x="48" y="472" font-size="12" fill="#475569">* Проектное решение: действие «Обновить» и IWarehouseRepository в ТЗ не заданы. Обновление поставщиков (RefreshSupplierCommand) — аналогично.</text>
 </svg>

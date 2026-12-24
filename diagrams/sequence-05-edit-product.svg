@@ -17,8 +17,8 @@
   <text x="904" y="121" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">ProductDialogWindow</text>
   <rect x="1064" y="96" width="176" height="40" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
   <text x="1152" y="121" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">ProductDialogViewModel</text>
-  <rect x="1336" y="96" width="128" height="40" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
-  <text x="1400" y="121" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">БД *</text>
+  <rect x="1312" y="96" width="176" height="40" fill="#FFFFFF" stroke="#334155" stroke-width="1"/>
+  <text x="1400" y="121" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">IWarehouseRepository *</text>
   <rect x="48" y="628" width="1464" height="600" fill="none" stroke="#1E40AF" stroke-width="1"/>
   <polygon points="48,628 92,628 92,640 84,648 48,648" fill="#FFFFFF" stroke="#1E40AF" stroke-width="1"/>
   <text x="56" y="642" font-size="11" font-weight="700" fill="#1E40AF">alt</text>
@@ -51,8 +51,8 @@
   <text x="1196" y="536" font-size="12" fill="#0F172A">Проверить поля по тем же</text>
   <text x="1196" y="552" font-size="12" fill="#0F172A">правилам, что при добавлении</text>
   <polyline points="1152,612 904,612" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_334155)"/>
-  <text x="1028" y="590" font-size="12" fill="#0F172A" text-anchor="middle">Красная рамка и блокировка</text>
-  <text x="1028" y="606" font-size="12" fill="#0F172A" text-anchor="middle">«Сохранить» при ошибке</text>
+  <text x="1028" y="590" font-size="12" fill="#0F172A" text-anchor="middle">Красная рамка, сообщение об ошибке</text>
+  <text x="1028" y="606" font-size="12" fill="#0F172A" text-anchor="middle">и блокировка «Сохранить»</text>
   <text x="168" y="644" font-size="12" fill="#1E40AF">[нажата «Сохранить», ошибок нет]</text>
   <polyline points="160,680 904,680" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
   <text x="168" y="674" font-size="12" fill="#0F172A">Нажать «Сохранить»</text>
@@ -63,7 +63,7 @@
   <polyline points="904,808 656,808" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_334155)"/>
   <text x="780" y="802" font-size="12" fill="#0F172A" text-anchor="middle">true (результат ShowDialog)</text>
   <polyline points="656,848 1400,848" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
-  <text x="664" y="842" font-size="12" fill="#0F172A">UPDATE в Products по Id *</text>
+  <text x="664" y="842" font-size="12" fill="#0F172A">UpdateProduct(EditingProduct) *</text>
   <polyline points="1400,888 656,888" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_334155)"/>
   <text x="1392" y="882" font-size="12" fill="#0F172A" text-anchor="end">Запись обновлена</text>
   <polyline points="656,916 688,916 688,940 656,940" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
@@ -81,8 +81,8 @@
   <polyline points="904,1156 656,1156" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#mk_open_334155)"/>
   <text x="780" y="1150" font-size="12" fill="#0F172A" text-anchor="middle">false</text>
   <polyline points="656,1184 688,1184 688,1208 656,1208" fill="none" stroke="#334155" stroke-width="1" marker-end="url(#mk_block_334155)"/>
-  <text x="700" y="1192" font-size="12" fill="#0F172A">SelectedProduct и БД не</text>
+  <text x="700" y="1192" font-size="12" fill="#0F172A">SelectedProduct и хранилище не</text>
   <text x="700" y="1208" font-size="12" fill="#0F172A">изменены: правка шла в копии</text>
   <text x="48" y="1272" font-size="12" fill="#475569">Сплошная стрелка — вызов, пунктирная — ответ или привязка данных.</text>
-  <text x="48" y="1288" font-size="12" fill="#475569">* Проектное решение: работа с БД в ТЗ варианта 4 не описана (конкретная СУБД не задана).</text>
+  <text x="48" y="1288" font-size="12" fill="#475569">* Проектное решение: работа с БД через IWarehouseRepository (DatabaseRepository) в ТЗ варианта 4 не описана (СУБД не задана).</text>
 </svg>
