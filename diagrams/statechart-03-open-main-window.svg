@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="740" viewBox="0 0 680 740" font-family="Arial, sans-serif">
+  <title>Диаграмма состояний 3. Открытие главного окна и показ таблиц</title>
+  <defs>
+    <marker id="mk_open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#000000" stroke-width="1.2"/>
+    </marker>
+  </defs>
+  <rect width="680" height="740" fill="#FFFFFF"/>
+  <text x="40" y="36" font-size="16" font-weight="700" fill="#000000">Диаграмма состояний 3. Открытие главного окна и показ таблиц</text>
+  <text x="40" y="58" font-size="11" font-weight="400" fill="#000000">Предварительная проектная модель: код в src/ ещё не написан. Вариант 4 «Складской учёт» (Задания.pdf, стр. 8–9).</text>
+  <circle cx="340" cy="112" r="10" fill="#000000" stroke="#000000" stroke-width="1"/>
+  <polyline points="340,122 340,160" fill="none" stroke="#000000" stroke-width="1.2" marker-end="url(#mk_open)"/>
+  <rect x="130.0" y="160" width="420" height="78" rx="10" ry="10" fill="#FFFFFF" stroke="#000000" stroke-width="1.2"/>
+  <text x="340.0" y="179" font-size="12" font-weight="700" fill="#000000" text-anchor="middle">Инициализация главного окна</text>
+  <line x1="130.0" y1="188" x2="550.0" y2="188" stroke="#000000" stroke-width="1"/>
+  <text x="142.0" y="205" font-size="11" font-weight="400" fill="#000000">entry / создать MainWindow и MainViewModel</text>
+  <text x="142.0" y="221" font-size="11" font-weight="400" fill="#000000">entry / назначить DataContext = viewModel</text>
+  <polyline points="340,238 340,282" fill="none" stroke="#000000" stroke-width="1.2" marker-end="url(#mk_open)"/>
+  <text x="352" y="264" font-size="11" font-weight="400" fill="#000000">Запрос данных *</text>
+  <rect x="130.0" y="282" width="420" height="78" rx="10" ry="10" fill="#FFFFFF" stroke="#000000" stroke-width="1.2"/>
+  <text x="340.0" y="301" font-size="12" font-weight="700" fill="#000000" text-anchor="middle">Загрузка данных из хранилища</text>
+  <line x1="130.0" y1="310" x2="550.0" y2="310" stroke="#000000" stroke-width="1"/>
+  <text x="142.0" y="327" font-size="11" font-weight="400" fill="#000000">do / GetProducts(), GetSuppliers() *</text>
+  <text x="142.0" y="343" font-size="11" font-weight="400" fill="#000000">exit / заполнить коллекции Products и Suppliers</text>
+  <polyline points="340,360 340,404" fill="none" stroke="#000000" stroke-width="1.2" marker-end="url(#mk_open)"/>
+  <text x="352" y="386" font-size="11" font-weight="400" fill="#000000">Данные загружены</text>
+  <rect x="130.0" y="404" width="420" height="94" rx="10" ry="10" fill="#FFFFFF" stroke="#000000" stroke-width="1.2"/>
+  <text x="340.0" y="423" font-size="12" font-weight="700" fill="#000000" text-anchor="middle">Отображение таблиц в главном окне</text>
+  <line x1="130.0" y1="432" x2="550.0" y2="432" stroke="#000000" stroke-width="1"/>
+  <text x="142.0" y="449" font-size="11" font-weight="400" fill="#000000">entry / привязка ItemsSource: Products, Suppliers</text>
+  <text x="142.0" y="465" font-size="11" font-weight="400" fill="#000000">do / показ вкладок «Товары» и «Поставщики»</text>
+  <text x="142.0" y="481" font-size="11" font-weight="400" fill="#000000">exit / закрыть LoginWindow</text>
+  <polyline points="340,498 340,542" fill="none" stroke="#000000" stroke-width="1.2" marker-end="url(#mk_open)"/>
+  <circle cx="340" cy="555" r="13" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="340" cy="555" r="8" fill="#000000" stroke="#000000" stroke-width="1"/>
+  <text x="40" y="676" font-size="10" font-weight="400" fill="#000000">Обозначения (UML 2.5): чёрный круг — начальное состояние; ромб — выбор; двойной круг — завершение.</text>
+  <text x="40" y="692" font-size="10" font-weight="400" fill="#000000">* Проектное решение: работа с БД через IWarehouseRepository (DatabaseRepository) в ТЗ варианта 4 не задана.</text>
+</svg>
